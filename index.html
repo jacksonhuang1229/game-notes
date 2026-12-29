@@ -123,12 +123,42 @@
       margin-bottom: 28px;
     }
 
+    .toc-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-bottom: 12px;
+    }
+
     .toc-title {
       font-size: 0.9rem;
       color: var(--accent-gold);
       font-weight: 700;
-      margin-bottom: 8px;
       letter-spacing: 0.5px;
+    }
+
+    .toc a.progress-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 197, 107, 0.45);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .toc a.progress-btn:hover {
+      background: rgba(245, 197, 107, 0.24);
+      border-color: var(--accent-gold);
+      color: #fff;
+      text-decoration: none;
+      transform: translateY(-1px);
     }
 
     .toc ul {
@@ -293,7 +323,10 @@
 
     <!-- 目錄導覽 -->
     <nav class="toc" aria-label="文章目錄">
-      <div class="toc-title">文章目錄</div>
+      <div class="toc-header">
+        <div class="toc-title">文章目錄</div>
+        <a class="progress-btn" href="./progress.html">📊 最新遊戲進度總覽（2026-12-29）</a>
+      </div>
       <ul>
         <li><a href="#why-stuck">1. 為什麼戰力高卻卡 7-14？</a></li>
         <li><a href="#bonds">2. 契約羈絆整理表</a></li>

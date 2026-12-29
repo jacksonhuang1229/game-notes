@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《女神帝國：天使降臨》遊戲進度總覽｜2026-12-29</title>
+  <meta name="description" content="《女神帝國：天使降臨》2026年12月最新遊戲進度紀錄：幽影神殿9-1戰力26.8萬、魔星塔75層、主力角色（青行燈、天秤女神、貂蟬、摩羯女神、妖刀姬）等級與紅品呂布入手紀錄。" />
+  <meta name="keywords" content="女神帝國天使降臨, 遊戲進度, 幽影神殿9-1, 呂布, 青行燈, 天秤女神, 貂蟬, 摩羯女神, 妖刀姬, 神鑽儲值分析" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="個人遊戲筆記" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="《女神帝國：天使降臨》遊戲進度總覽｜2026-12-29" />
+  <meta property="og:description" content="從 7-14 一路推到幽影神殿 9-1！完整紀錄主力升星、戰力變化、紅品呂布入手與儲值性價比分析。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="個人遊戲筆記" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="《女神帝國：天使降臨》遊戲進度總覽｜2026-12-29" />
+  <meta name="twitter:description" content="從 7-14 一路推到幽影神殿 9-1！完整紀錄主力升星、戰力變化、紅品呂布入手與儲值性價比分析。" />
+
+  <style>
+    :root {
+      --bg-main: #0d111a;
+      --bg-card: #151b29;
+      --bg-card-hover: #1b2336;
+      --text-primary: #eef2ff;
+      --text-secondary: #a5b4cf;
+      --accent-gold: #f5c56b;
+      --accent-blue: #60a5fa;
+      --accent-red: #f87171;
+      --accent-green: #4ade80;
+      --border-color: #27324a;
+      --tag-bg: rgba(245, 197, 107, 0.14);
+      --max-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at top, #18223a 0%, var(--bg-main) 55%);
+      color: var(--text-primary);
+      line-height: 1.7;
+      padding: 24px 16px 60px;
+    }
+
+    a {
+      color: var(--accent-blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    /* 頂部標題與導覽 */
+    header {
+      background: linear-gradient(135deg, #1b243b 0%, #141928 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 28px 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 197, 107, 0.35);
+      font-weight: 600;
+    }
+
+    .badge.red {
+      background: rgba(248, 113, 113, 0.14);
+      color: var(--accent-red);
+      border-color: rgba(248, 113, 113, 0.35);
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+      line-height: 1.35;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .meta-info {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: var(--accent-gold);
+    }
+
+    /* 關鍵數據儀表板 */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-align: center;
+      transition: border-color 0.2s ease;
+    }
+
+    .stat-card:hover {
+      border-color: #36476a;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .stat-value {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    .stat-sub {
+      font-size: 0.82rem;
+      color: var(--accent-green);
+      margin-top: 4px;
+    }
+
+    /* 卡片區塊 */
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s ease;
+    }
+
+    section.card:hover {
+      border-color: #36476a;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      color: var(--accent-gold);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    /* 時間軸 */
+    .timeline {
+      list-style: none;
+      border-left: 2px solid var(--border-color);
+      padding-left: 20px;
+      margin-left: 6px;
+    }
+
+    .timeline li {
+      position: relative;
+      margin-bottom: 16px;
+    }
+
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: -26px;
+      top: 7px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      box-shadow: 0 0 8px rgba(245, 197, 107, 0.6);
+    }
+
+    .tl-stage {
+      font-weight: 700;
+      color: #fff;
+      font-size: 1.02rem;
+    }
+
+    .tl-detail {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    /* 表格樣式 */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #1d263b;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .tag-red {
+      color: var(--accent-red);
+      font-weight: 600;
+    }
+
+    .tag-gold {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .callout {
+      background: rgba(96, 165, 250, 0.08);
+      border-left: 4px solid var(--accent-blue);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 12px;
+      font-size: 0.94rem;
+    }
+
+    ul.notes {
+      margin-left: 20px;
+    }
+
+    ul.notes li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    @media (max-width: 600px) {
+      header, section.card {
+        padding: 18px 16px;
+      }
+      .stat-value {
+        font-size: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="./index.html">← 返回 7-14 卡關分析攻略</a>
+
+    <header>
+      <div class="badge-row">
+        <span class="badge">女神帝國：天使降臨</span>
+        <span class="badge red">進度總覽入口</span>
+        <span class="badge">更新至 2026-12-29</span>
+      </div>
+      <h1>遊戲進度總覽｜幽影神殿 9-1 與主力養成紀錄</h1>
+      <div class="meta-info">
+        <span>玩家名稱：明石諾拉</span>
+        <span>伺服器：妖刀姬 S20</span>
+        <span>玩家等級：Lv.46</span>
+      </div>
+    </header>
+
+    <!-- 關鍵數據儀表板 -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">目前戰力</div>
+        <div class="stat-value">30.88 萬</div>
+        <div class="stat-sub">9-1 紀錄時為 26.8 萬</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">主線進度</div>
+        <div class="stat-value">幽影神殿 9-1</div>
+        <div class="stat-sub">已通關 8-44 自選門檻</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">魔星塔進度</div>
+        <div class="stat-value">第 75 層</div>
+        <div class="stat-sub">排名約第 78 名</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">已儲值總額</div>
+        <div class="stat-value">$363 TWD</div>
+        <div class="stat-sub">入手紅品核心呂布</div>
+      </div>
+    </div>
+
+    <!-- 推圖里程碑 -->
+    <section class="card">
+      <h2>1. 推圖與戰力成長時間軸</h2>
+      <ul class="timeline">
+        <li>
+          <div class="tl-stage">2026-12-28｜星冕聖庭 7-14（戰力 13.61 萬）</div>
+          <div class="tl-detail">主力為天秤／青行燈／貂蟬（81）、妖刀姬（80）、摩羯女神（62）。發現共鳴等級受 62 級拖累，開始調整陣容與升星策略。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜星冕聖庭 7-30／魔星塔 54 層（戰力 15.47 萬）</div>
+          <div class="tl-detail">摩羯女神拉至 80 級，全員來到 80～81 級，整體續航與輸出穩定許多。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜神諭天樞 8-1 → 8-23（戰力 19.22 萬 → 19.78 萬）</div>
+          <div class="tl-detail">青行燈與天秤女神率先升上紅色 0 星，上限拉至 110 級並解鎖神器欄位。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜神諭天樞 8-28（戰力 25.04 萬）</div>
+          <div class="tl-detail">貂蟬、摩羯女神相繼升上紅星，共 4 隻紅星主力（剩妖刀姬卡 80 級）。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜幽影神殿 9-1（戰力 26.8 萬 → 30.88 萬）</div>
+          <div class="tl-detail">突破 8-44 門檻，完成第 4 輪女神集結千抽自選（目標：青行燈）；首儲與加碼入手核心輸出「呂布」並升上紅品。</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 主力角色清單 -->
+    <section class="card">
+      <h2>2. 主力角色狀態紀錄（9-1 截圖數值）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>角色</th>
+              <th>品質 / 等級</th>
+              <th>戰力</th>
+              <th>生命</th>
+              <th>攻擊</th>
+              <th>防禦</th>
+              <th>破甲</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>青行燈</strong></td>
+              <td><span class="tag-red">紅星</span> Lv.101</td>
+              <td><strong>8.40 萬</strong></td>
+              <td>92,926</td>
+              <td>8,145</td>
+              <td>3,047</td>
+              <td>4,126</td>
+            </tr>
+            <tr>
+              <td><strong>天秤女神</strong></td>
+              <td><span class="tag-red">紅星</span> Lv.101</td>
+              <td><strong>6.27 萬</strong></td>
+              <td>87,530</td>
+              <td>4,810</td>
+              <td>3,259</td>
+              <td>2,086</td>
+            </tr>
+            <tr>
+              <td><strong>貂蟬</strong></td>
+              <td><span class="tag-red">紅星</span> Lv.86</td>
+              <td>4.76 萬</td>
+              <td>61,281</td>
+              <td>4,423</td>
+              <td>2,086</td>
+              <td>2,145</td>
+            </tr>
+            <tr>
+              <td><strong>摩羯女神</strong></td>
+              <td><span class="tag-red">紅星</span> Lv.86</td>
+              <td>3.89 萬</td>
+              <td>42,643</td>
+              <td>4,075</td>
+              <td>1,355</td>
+              <td>2,076</td>
+            </tr>
+            <tr>
+              <td><strong>妖刀姬</strong></td>
+              <td><span class="tag-gold">金框</span> Lv.80</td>
+              <td>3.46 萬</td>
+              <td>41,111</td>
+              <td>3,222</td>
+              <td>1,200</td>
+              <td>1,704</td>
+            </tr>
+            <tr>
+              <td><strong>呂布（新入手）</strong></td>
+              <td><span class="tag-red">紅星（晉升中）</span></td>
+              <td colspan="5">首儲 6 神鑽＋超值贈禮 6 神鑽取得 2 張本體，已用「晉升英靈-群英」升星</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>陣容觀察：</strong>呂布上場後可與<strong>貂蟬</strong>觸發「同時上陣，生命 +15%」契約；天秤與摩羯則維持「防禦 +15%」前排契約。
+      </div>
+    </section>
+
+    <!-- 儲值與神鑽性價比紀錄 -->
+    <section class="card">
+      <h2>3. 儲值紀錄與神鑽（代金券）性價比速查</h2>
+      <ul class="notes" style="margin-bottom: 14px;">
+        <li><strong>已消費 1：$33 TWD</strong>（6 神鑽＋首儲 60 鑽）→ 兌換第一階首儲贈禮「<strong>S+ 核心呂布</strong>」。</li>
+        <li><strong>已消費 2：$330 TWD</strong>（68 神鑽＋首儲 680 鑽，單價 <strong>$4.85 / 鑽</strong> 為全場最划算）→ 花 6 神鑽拿第二階「<strong>核心呂布本體＋紅裝護肩＋晉升英靈</strong>」，剩餘 <strong>62 神鑽</strong>保留觀望。</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>台幣價格</th>
+              <th>獲得神鑽</th>
+              <th>首儲加贈鑽石</th>
+              <th>單顆成本</th>
+              <th>評價</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>$33</td><td>6 神鑽</td><td>+60</td><td>$5.50</td><td>小額拿首儲呂布必買</td></tr>
+            <tr><td>$170</td><td>30 神鑽</td><td>+300</td><td>$5.67</td><td>性價比最低（避開）</td></tr>
+            <tr><td><strong>$330</strong></td><td><strong>68 神鑽</strong></td><td><strong>+680</strong></td><td><strong>$4.85</strong></td><td><strong>中小額匯率最佳</strong></td></tr>
+            <tr><td>$490</td><td>98 神鑽</td><td>+980</td><td>$5.00</td><td>基準線</td></tr>
+            <tr><td>$670</td><td>128 神鑽</td><td>+1,280</td><td>$5.23</td><td>略虧（避開）</td></tr>
+            <tr><td>$990</td><td>198 神鑽</td><td>+1,980</td><td>$5.00</td><td>基準線</td></tr>
+            <tr><td>$1,690</td><td>328 神鑽</td><td>+3,280</td><td>$5.15</td><td>略虧</td></tr>
+            <tr><td>$3,290</td><td>648 神鑽</td><td>+6,480</td><td>$5.08</td><td>重課拿 648 滿額豪禮回報最高</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 下一步待辦 -->
+    <section class="card">
+      <h2>4. 接下來優化待辦</h2>
+      <ul class="notes">
+        <li>整理 4 隻紅星主力（青行燈、天秤、貂蟬、摩羯）裝備欄上的紅點與換裝強化。</li>
+        <li>將第 4 輪千抽自選領取<strong>青行燈</strong>，繼續衝高主力星級；背包另有一張額外的 <strong>S+ 天秤女神</strong> 可供升星。</li>
+        <li>剩餘神鑽（62 神鑽）可留給魔星塔每 30 層的「6 神鑽特惠禮包」，或高價值的月卡／特權卡，<strong>不建議為了 100 抽隨機 S+ 保底硬湊消費</strong>。</li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 個人遊戲筆記 — 部署於 GitHub Pages｜<a href="./index.html">返回攻略首頁</a>
+    </footer>
+  </div>
+</body>
+</html>
