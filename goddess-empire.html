@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《女神帝國：天使降臨》7-14 卡關分析與 T0 角色陣容攻略｜阿宅哥遊戲實況紀錄</title>
+  <meta name="description" content="《女神帝國：天使降臨》2026年12月最新實戰攻略：7-14卡關主因排查、共鳴等級免費重生技巧、契約羈絆表格，以及伺服器前兩名大佬陣容觀察與T0角色（呂布、處女女神）推薦。" />
+  <meta name="keywords" content="女神帝國天使降臨, 女神帝國, 7-14卡關, 攻略, 角色推薦, T0角色, 呂布, 處女女神, 妖刀姬, 青行燈, 貂蟬, 天秤女神, 摩羯女神, 共鳴等級" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="阿宅哥遊戲實況紀錄" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="《女神帝國：天使降臨》7-14 卡關分析與 T0 角色陣容攻略" />
+  <meta property="og:description" content="戰力高卻卡 7-14？解析共鳴等級陷阱、契約羈絆與伺服器前兩名大佬的真 T0 陣容配置。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="阿宅哥遊戲實況紀錄" />
+  <meta property="article:published_time" content="2026-12-28" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="《女神帝國：天使降臨》7-14 卡關分析與 T0 角色陣容攻略" />
+  <meta name="twitter:description" content="戰力高卻卡 7-14？解析共鳴等級陷阱、契約羈絆與伺服器前兩名大佬的真 T0 陣容配置。" />
+
+  <style>
+    /* =========================================
+       全域配色與基礎變數（方便日後調整主題色）
+       ========================================= */
+    :root {
+      --bg-main: #0d111a;
+      --bg-card: #151b29;
+      --bg-card-hover: #1b2336;
+      --text-primary: #eef2ff;
+      --text-secondary: #a5b4cf;
+      --accent-gold: #f5c56b;
+      --accent-blue: #60a5fa;
+      --accent-purple: #c084fc;
+      --border-color: #27324a;
+      --tag-bg: rgba(245, 197, 107, 0.14);
+      --max-width: 880px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at top, #18223a 0%, var(--bg-main) 55%);
+      color: var(--text-primary);
+      line-height: 1.75;
+      padding: 24px 16px 60px;
+    }
+
+    a {
+      color: var(--accent-blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    /* 頂部跨頁導覽列 */
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-bottom: 14px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .sub-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .sub-nav a {
+      color: var(--text-secondary);
+    }
+
+    .sub-nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* 頂部標題區 */
+    header {
+      background: linear-gradient(135deg, #1b243b 0%, #141928 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 197, 107, 0.35);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+      line-height: 1.35;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .meta-info {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    /* 目錄導覽 */
+    nav.toc {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px 22px;
+      margin-bottom: 28px;
+    }
+
+    .toc-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-bottom: 12px;
+    }
+
+    .toc-title {
+      font-size: 0.9rem;
+      color: var(--accent-gold);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .toc a.progress-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 197, 107, 0.45);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .toc a.progress-btn:hover {
+      background: rgba(245, 197, 107, 0.24);
+      border-color: var(--accent-gold);
+      color: #fff;
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .toc ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+    }
+
+    .toc a {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+    }
+
+    .toc a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* 內容卡片區塊 */
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 26px 26px;
+      margin-bottom: 22px;
+      transition: border-color 0.2s ease;
+    }
+
+    section.card:hover {
+      border-color: #36476a;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent-gold);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      color: var(--accent-blue);
+      margin: 18px 0 8px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: #fff;
+    }
+
+    /* 重點提示框 */
+    .callout {
+      background: rgba(96, 165, 250, 0.08);
+      border-left: 4px solid var(--accent-blue);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 0.96rem;
+    }
+
+    .callout.gold {
+      background: rgba(245, 197, 107, 0.08);
+      border-left-color: var(--accent-gold);
+    }
+
+    /* 表格樣式 */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 480px;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 10px 14px;
+      text-align: left;
+    }
+
+    th {
+      background: #1d263b;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    /* 頁尾與外部連結 */
+    footer {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 22px 26px;
+      margin-top: 30px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    footer h2 {
+      font-size: 1.1rem;
+      border-bottom: none;
+      padding-bottom: 0;
+      margin-bottom: 10px;
+    }
+
+    .copyright {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      header, section.card, footer {
+        padding: 20px 18px;
+      }
+      .toc ul {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a class="back-link" href="./index.html">← 返回阿宅哥遊戲實況紀錄首頁</a>
+      <div class="sub-nav">
+        <a href="./progress.html">📊 女神帝國進度總覽</a>
+        <a href="./legend-of-mortal.html">🗡️ 活俠傳實況紀錄</a>
+      </div>
+    </div>
+
+    <!-- 頂部標題區 -->
+    <header>
+      <div class="badge-row">
+        <span class="badge">女神帝國：天使降臨</span>
+        <span class="badge">實戰卡關分析</span>
+        <span class="badge">2026-12-11 開服</span>
+      </div>
+      <h1>《女神帝國：天使降臨》7-14 卡關分析與 T0 角色陣容攻略</h1>
+      <div class="meta-info">
+        <span>發布日期：2026-12-28</span>
+        <span>類型：放置卡牌手遊</span>
+        <span>狀態：巴哈姆特尚無專屬哈啦板</span>
+      </div>
+    </header>
+
+    <!-- 目錄導覽 -->
+    <nav class="toc" aria-label="文章目錄">
+      <div class="toc-header">
+        <div class="toc-title">文章目錄</div>
+        <a class="progress-btn" href="./progress.html">📊 最新遊戲進度總覽（2026-12-30）</a>
+      </div>
+      <ul>
+        <li><a href="#why-stuck">1. 為什麼戰力高卻卡 7-14？</a></li>
+        <li><a href="#bonds">2. 契約羈絆整理表</a></li>
+        <li><a href="#top-players">3. 大佬陣容與真 T0 角色</a></li>
+        <li><a href="#solutions">4. 突破 7-14 調整步驟</a></li>
+        <li><a href="#links">5. 其他討論連結</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <article>
+        <!-- 第一章：7-14 卡關主因 -->
+        <section id="why-stuck" class="card">
+          <h2>1. 為什麼戰力比對面高（13.61 萬 vs 11.79 萬），還是卡在 7-14？</h2>
+          <p>《女神帝國：天使降臨》剛開服不久，目前網路上的攻略多半屬於通用模板。實際在 7-14 排查後，發現戰力贏過對面卻推不過的核心原因主要有兩個：</p>
+          <ul>
+            <li><strong>「共鳴等級」被第 5 隻角色拖住：</strong>共鳴機制看的是主力培養 5 隻角色中的「最低等級」。目前天秤女神（81）、青行燈（81）、貂蟬（81）、妖刀姬（80，卡突破上限），但第 5 隻<strong>摩羯女神</strong>僅 62 級，進場在 80 級關卡裡幾乎一碰就倒、打不出有效輸出或輔助效果。</li>
+            <li><strong>缺補師，且契約羈絆未觸發：</strong>目前隊伍是「1 坦（天秤）＋ 2 控場（貂蟬、青行燈）＋ 1 加速輔助（摩羯）＋ 1 卡等輸出（妖刀姬）」，完全沒有治療角色，打不穿對面前排雙戰士＋水瓶女神的續航，同時幾組關鍵的攻擊／生命契約也沒有同時上陣。</li>
+          </ul>
+          <div class="callout">
+            <strong>關鍵觀念：</strong>遊戲內建「<strong>免費重生</strong>」功能。遇到主力卡在 80 級突破上限時，不要硬扛，直接重生轉移經驗與突破石給能升星的 S+ 卡當作共鳴底座即可。
+          </div>
+        </section>
+
+        <!-- 第二章：契約羈絆表格 -->
+        <section id="bonds" class="card">
+          <h2>2. 核心角色契約羈絆整理表</h2>
+          <p>編隊時盡量湊齊同時上陣的契約組合，前期能直接補上關鍵的攻擊與坦度缺口：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>主角色</th>
+                  <th>契約搭配角色</th>
+                  <th>同時上陣效果</th>
+                  <th>備註</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>妖刀姬</td>
+                  <td>姑獲鳥</td>
+                  <td>攻擊 +15%</td>
+                  <td>雙突襲切敵方中後排非常有效</td>
+                </tr>
+                <tr>
+                  <td>貂蟬</td>
+                  <td>呂布</td>
+                  <td>生命 +15%</td>
+                  <td>後期頂級控制＋主 C 組合</td>
+                </tr>
+                <tr>
+                  <td>青行燈</td>
+                  <td>玉藻前</td>
+                  <td>攻擊 +15%</td>
+                  <td>群控法師輸出補強</td>
+                </tr>
+                <tr>
+                  <td>天秤女神</td>
+                  <td>摩羯女神</td>
+                  <td>防禦 +15%</td>
+                  <td>星座雙人組，撐住前排坦度</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 第三章：大佬陣容觀察 -->
+        <section id="top-players" class="card">
+          <h2>3. 伺服器前兩名大佬陣容觀察與真 T0 角色推薦</h2>
+          <p>觀察本服排行榜前兩名玩家（灰岩泰絲、Yua）的後期陣容（140～162 級），可以非常明確看出目前版本最值得砸資源的 T0 核心：</p>
+          <ul>
+            <li><strong>真 T0 核心主 C — 呂布（核心）：</strong>兩位大佬皆升到 5 鑽滿星（160～162 級），是目前無可取代的天花板輸出，且能與貂蟬觸發契約。</li>
+            <li><strong>最強治療補師 — 處女女神（核心）：</strong>兩位大佬皆上陣（140～141 級），是目前推圖與續航的首選奶媽。</li>
+            <li><strong>後期依然實用的隊友（有練不虧）：</strong>
+              <ul>
+                <li><strong>青行燈：</strong>大佬 1 號帶到 141 級（3 鑽），群控與奧術輸出穩定。</li>
+                <li><strong>貂蟬：</strong>大佬 1 號帶到 140 級，睡眠與放逐控制極強。</li>
+                <li><strong>天秤女神 &amp; 摩羯女神：</strong>大佬 2 號兩隻都帶到 140 級，防禦 +15% 契約在推圖前排很穩。</li>
+              </ul>
+            </li>
+          </ul>
+          <div class="callout gold">
+            <strong>小結：</strong>如果你手上已經練了青行燈、貂蟬、天秤女神與摩羯女神，其實方向完全沒錯，後期都可以繼續留在隊伍裡。
+          </div>
+        </section>
+
+        <!-- 第四章：突破 7-14 調整步驟 -->
+        <section id="solutions" class="card">
+          <h2>4. 突破 7-14 具體調整步驟</h2>
+          <ol>
+            <li><strong>免費重生 + 共鳴拉等：</strong>將 80 級妖刀姬免費重生，把資源先灌給<strong>可升星突破 80 級上限的 S+ 卡</strong>當共鳴底座，先將 5 隻底座全拉到 81 級以上（優先拉起摩羯女神），再把妖刀姬放進共鳴格子蹭等級。</li>
+            <li><strong>陣容與站位微調：</strong>把背包中的「<strong>姑獲鳥</strong>」拉進共鳴升至 81 級，替換摩羯女神或貂蟬，直接觸發妖刀姬「同時上陣，攻擊 +15%」契約。利用雙突襲角切掉敵方中後排的青行燈與水瓶女神；<strong>天秤女神</strong>則單獨頂在最前排吸住第一波傷害。</li>
+            <li><strong>後續抽卡與心願單方向：</strong>存有十連抽與鑽石時，心願單／自選優先鎖定：<strong>呂布</strong>（搭貂蟬）＞ <strong>處女女神</strong>（主力補師）＞ <strong>玉藻前</strong>（搭青行燈），或補齊手上主力角色（妖刀姬、青行燈、天秤）的重複卡來升星突破等級上限。</li>
+          </ol>
+        </section>
+      </article>
+    </main>
+
+    <!-- 頁尾：其他討論連結 -->
+    <footer id="links">
+      <h2>其他討論與社群連結</h2>
+      <ul>
+        <li><a href="https://www.mobile01.com/topicdetail.php?f=675&t=7323492" target="_blank" rel="noopener noreferrer">Mobile01 開服情報討論串</a></li>
+        <li><a href="https://www.game735.com/thread-544349-1-1.html" target="_blank" rel="noopener noreferrer">Game735 新手開荒與無課養成討論區</a></li>
+        <li><a href="https://free9977.pixnet.net/blog/posts/975980606246761436" target="_blank" rel="noopener noreferrer">痞客邦開荒陣容與養成攻略</a></li>
+      </ul>
+      <p style="margin-top: 8px;">若想追蹤即時兌換碼與玩家交流，建議關注官方 Facebook 粉絲專頁或遊戲內建 Discord 社群。</p>
+      <div class="copyright">
+        © 2026 阿宅哥遊戲實況紀錄 — 部署於 GitHub Pages｜<a href="./index.html">返回多遊戲首頁</a>｜<a href="./progress.html">查看進度總覽</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

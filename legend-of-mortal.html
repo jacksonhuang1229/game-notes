@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《活俠傳》實況紀錄專頁｜2026-12-30（六月上旬）｜阿宅哥遊戲實況紀錄</title>
+  <meta name="description" content="《活俠傳》2026-12-30 實況完整紀錄：前導初始煉丹與 R01–R10 兩批共十輪行動前分析、決策與結果、R01 大師兄琴棋書畫骰 98、R06 段考比武獲勝、六月評點貢獻不足教訓與最新六月上旬存檔建議。" />
+  <meta name="keywords" content="活俠傳, 阿宅哥遊戲實況紀錄, 趙活, 唐門, 煉丹, 大師兄琴棋書畫, 段考勝利, 六月上旬, 貢獻度, 心相" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="阿宅哥遊戲實況紀錄" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="《活俠傳》實況紀錄專頁｜2026-12-30（六月上旬）" />
+  <meta property="og:description" content="前導煉丹＋R01–R10 完整行動紀錄：段考比武 8 回合獲勝、六月評點貢獻 47 差 3 點變 -3 教訓，最新自動存檔第一年六月上旬。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="阿宅哥遊戲實況紀錄" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="《活俠傳》實況紀錄專頁｜2026-12-30（六月上旬）" />
+  <meta name="twitter:description" content="前導煉丹＋R01–R10 完整行動紀錄：段考比武 8 回合獲勝、六月評點貢獻 47 差 3 點變 -3 教訓，最新自動存檔第一年六月上旬。" />
+
+  <style>
+    :root {
+      --bg-main: #0d111a;
+      --bg-card: #151b29;
+      --bg-card-hover: #1b2336;
+      --text-primary: #eef2ff;
+      --text-secondary: #a5b4cf;
+      --accent-gold: #f5c56b;
+      --accent-blue: #60a5fa;
+      --accent-green: #4ade80;
+      --accent-red: #f87171;
+      --accent-purple: #c084fc;
+      --border-color: #27324a;
+      --tag-bg: rgba(245, 197, 107, 0.14);
+      --max-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at top, #18223a 0%, var(--bg-main) 55%);
+      color: var(--text-primary);
+      line-height: 1.7;
+      padding: 24px 16px 60px;
+    }
+
+    a {
+      color: var(--accent-blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    /* 頂部跨頁導覽 */
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-bottom: 14px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .sub-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .sub-nav a {
+      color: var(--text-secondary);
+    }
+
+    .sub-nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* 標題區 */
+    header {
+      background: linear-gradient(135deg, #1b243b 0%, #141928 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 28px 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 197, 107, 0.35);
+      font-weight: 600;
+    }
+
+    .badge.green {
+      background: rgba(74, 222, 128, 0.14);
+      color: var(--accent-green);
+      border-color: rgba(74, 222, 128, 0.35);
+    }
+
+    .badge.red {
+      background: rgba(248, 113, 113, 0.14);
+      color: var(--accent-red);
+      border-color: rgba(248, 113, 113, 0.35);
+    }
+
+    .badge.blue {
+      background: rgba(96, 165, 250, 0.14);
+      color: var(--accent-blue);
+      border-color: rgba(96, 165, 250, 0.35);
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+      line-height: 1.35;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .meta-info {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+    }
+
+    /* 最新狀態儀表板 */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 16px 18px;
+      text-align: center;
+      transition: border-color 0.2s ease;
+    }
+
+    .stat-card:hover {
+      border-color: #36476a;
+    }
+
+    .stat-label {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .stat-value {
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    .stat-value.negative {
+      color: var(--accent-red);
+    }
+
+    .stat-value.good {
+      color: var(--accent-green);
+    }
+
+    .stat-sub {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* 快速導覽 */
+    nav.toc {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 14px 20px;
+      margin-bottom: 22px;
+    }
+
+    .toc-title {
+      font-size: 0.88rem;
+      color: var(--accent-gold);
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    .toc ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+    }
+
+    .toc a {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .toc a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* 內容卡片 */
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s ease;
+    }
+
+    section.card:hover {
+      border-color: #36476a;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      color: var(--accent-gold);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h3 {
+      font-size: 1.06rem;
+      color: var(--accent-blue);
+      margin: 18px 0 10px;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+
+    strong {
+      color: #fff;
+    }
+
+    ul.notes {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    ul.notes li {
+      margin-bottom: 8px;
+    }
+
+    /* 提示框 */
+    .callout {
+      background: rgba(96, 165, 250, 0.08);
+      border-left: 4px solid var(--accent-blue);
+      padding: 13px 16px;
+      border-radius: 8px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+    }
+
+    .callout.gold {
+      background: rgba(245, 197, 107, 0.08);
+      border-left-color: var(--accent-gold);
+    }
+
+    .callout.green {
+      background: rgba(74, 222, 128, 0.08);
+      border-left-color: var(--accent-green);
+    }
+
+    .callout.warn {
+      background: rgba(248, 113, 113, 0.08);
+      border-left-color: var(--accent-red);
+    }
+
+    /* 輪次卡片 */
+    .round-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    article.round-card {
+      background: #101624;
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    article.round-card.highlight-win {
+      border-color: rgba(74, 222, 128, 0.45);
+    }
+
+    article.round-card.highlight-warn {
+      border-color: rgba(248, 113, 113, 0.45);
+    }
+
+    .round-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px dashed rgba(39, 50, 74, 0.95);
+    }
+
+    .round-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .round-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 197, 107, 0.35);
+    }
+
+    .round-tag.prelude {
+      background: rgba(192, 132, 252, 0.14);
+      color: var(--accent-purple);
+      border-color: rgba(192, 132, 252, 0.35);
+    }
+
+    .round-tag.win {
+      background: rgba(74, 222, 128, 0.14);
+      color: var(--accent-green);
+      border-color: rgba(74, 222, 128, 0.35);
+    }
+
+    .round-tag.warn {
+      background: rgba(248, 113, 113, 0.14);
+      color: var(--accent-red);
+      border-color: rgba(248, 113, 113, 0.35);
+    }
+
+    .round-stats {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .round-body {
+      display: grid;
+      gap: 8px;
+      font-size: 0.94rem;
+    }
+
+    .round-row strong {
+      color: var(--accent-blue);
+      margin-right: 4px;
+    }
+
+    .round-row.result strong {
+      color: var(--accent-gold);
+    }
+
+    /* 遊戲截圖卡片 */
+    figure.shot-box {
+      margin-top: 12px;
+      background: #0b0f18;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    figure.shot-box img {
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    figure.shot-box figcaption {
+      margin-top: 8px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    /* 表格樣式 */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 9px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #1d263b;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .tag-red {
+      color: var(--accent-red);
+      font-weight: 600;
+    }
+
+    .tag-green {
+      color: var(--accent-green);
+      font-weight: 600;
+    }
+
+    .tag-gold {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    @media (max-width: 600px) {
+      header, section.card {
+        padding: 18px 16px;
+      }
+      article.round-card {
+        padding: 15px 14px;
+      }
+      .stat-value {
+        font-size: 1.32rem;
+      }
+      .toc ul {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 頂部跨頁導覽 -->
+    <div class="top-bar">
+      <a class="back-link" href="./index.html">← 返回阿宅哥遊戲實況紀錄首頁</a>
+      <div class="sub-nav">
+        <a href="./progress.html">📊 女神帝國進度總覽</a>
+        <a href="./goddess-empire.html">📖 女神帝國 7-14 攻略</a>
+      </div>
+    </div>
+
+    <!-- 頂部標題區 -->
+    <header>
+      <div class="badge-row">
+        <span class="badge">活俠傳</span>
+        <span class="badge green">更新至 2026-12-30</span>
+        <span class="badge blue">第一年六月上旬</span>
+        <span class="badge">前導事件＋R01–R10 實況紀錄</span>
+      </div>
+      <h1>《活俠傳》實況紀錄｜第一年五月上旬至六月上旬</h1>
+      <div class="meta-info">
+        <span>主角身分：趙活（唐門雜魚）</span>
+        <span>最新存檔：傳奇002・第一年六月上旬（劇情）自動存檔 2026-12-30 18:00:18</span>
+        <span>下一步重點：先累積門派貢獻度（月底評點門檻 50）</span>
+      </div>
+    </header>
+
+    <!-- 最新進度儀表板（六月上旬） -->
+    <div class="stats-grid" aria-label="最新進度數值總覽">
+      <div class="stat-card">
+        <div class="stat-label">最新進度時間</div>
+        <div class="stat-value">六月上旬</div>
+        <div class="stat-sub">第一年・四師兄通知掌門召見</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">門派貢獻</div>
+        <div class="stat-value negative">-3</div>
+        <div class="stat-sub">六月評點需 50，原 47 扣 50</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">心相</div>
+        <div class="stat-value good">100</div>
+        <div class="stat-sub">滿值上限（100）</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">金錢 / 剩餘行動</div>
+        <div class="stat-value">900 / 3</div>
+        <div class="stat-sub">金錢 900、行動 3 格</div>
+      </div>
+    </div>
+
+    <div class="callout gold" style="margin-bottom: 22px;">
+      <strong>存檔狀態與手動檔未覆蓋說明：</strong>最新進度已由遊戲於 <strong>2026-12-30 18:00:18</strong> 自動保存至「<strong>傳奇002・第一年六月上旬（劇情）</strong>」（時間點在六月門派評點與選擇之後，四師兄來訪通知掌門召見，下一個骰子尚未啟動）。因目前仍處於劇情觸發鎖定狀態，系統暫時鎖定手動儲存；<strong>原有手動存檔（傳奇001、傳奇002 原 2026/12/25 19:23:37 手動檔）皆完整保留未覆蓋</strong>，傳奇003 欄位仍為空白。<strong>下一步建議優先累積門派貢獻</strong>，避免下次月底評點再次不足。
+    </div>
+
+    <!-- 快速導覽 -->
+    <nav class="toc" aria-label="活俠傳紀錄目錄">
+      <div class="toc-title">2026-12-30 實況目錄</div>
+      <ul>
+        <li><a href="#prelude-20261230">前導事件：讀檔與初始煉丹</a></li>
+        <li><a href="#batch1-20261230">第一批五輪（R01–R05）</a></li>
+        <li><a href="#batch2-20261230">第二批五輪（R06–R10）</a></li>
+        <li><a href="#stats-summary">重要數值演變總表</a></li>
+        <li><a href="#review-next">段考勝利、貢獻教訓與下次建議</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- =====================================================
+           日期區塊：2026-12-30（未來追加新日期時，可於上方新增新 <section> 區塊）
+           ===================================================== -->
+
+      <!-- 前導事件：初始煉丹（獨立標示，不計入 R01-R10） -->
+      <section id="prelude-20261230" class="card">
+        <h2>前導事件｜2026-12-30 讀檔與初始煉丹（不計入 R01–R10）</h2>
+        <p>本段為實況開局讀檔後的首次單輪試探行動，與後續兩批五輪（R01–R10）分開計數。</p>
+
+        <div class="round-list">
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag prelude">前導事件</span>
+                <span>第一年五月上旬｜讀檔後進入煉丹房（煉丹・製藥）</span>
+              </div>
+              <div class="round-stats">起點 13/15/3/900 → 結果 23/0/2/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>起點與前況：</strong>讀取最近手動存檔 <strong>傳奇002</strong>（第一年五月上旬，原存檔時間 2026/12/25 19:23:37，未覆蓋手動檔）。角色趙活（唐門雜魚），貢獻 <strong>13</strong>、心相 <strong>15</strong>（偏低）、行動 <strong>3</strong>、金錢 <strong>900</strong>。</div>
+              <div class="round-row"><strong>行動前分析：</strong>心相偏低，原計畫先探查弟子休息處／後山等可恢復心相的場所，避免盲目消耗剩餘三次行動或金錢。</div>
+              <div class="round-row"><strong>決策與行動：</strong>點擊地圖左上方建築進入「<strong>煉丹房</strong>」（此點擊會直接消耗行動 1，非僅預覽地點，行動由 3 降至 2）。畫面顯示「工作：煉丹・製藥」（研究毒藥、調配藥物變賣維持生計），並非休息場所；因已進入工作，決定接著點擊工作卡片完成並觀察收益。</div>
+              <div class="round-row result"><strong>執行結果：</strong>貢獻度 <strong>13 → 23（+10）</strong>，心相 <strong>15 → 0</strong>，剩餘行動 <strong>2</strong>，金錢 <strong>900</strong> 不變。事件中二師兄指導趙活配藥，因做事仍有疏漏而遭責罵。</div>
+              <div class="round-row"><strong>前導結論：</strong>煉丹適合增加貢獻，但會將原本就偏低的心相直接扣至 0；結束事件回地圖後，後續須優先尋找能恢復心相的場所，不宜再盲目接降低心相的工作。</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 第一批五輪：R01-R05 -->
+      <section id="batch1-20261230" class="card">
+        <h2>第一批五輪｜2026-12-30（R01–R05：心相修復與基礎養成）</h2>
+        <p>承接前導煉丹後現況（第一年五月上旬，貢獻 23、心相 0、行動 2、金錢 900）。目標為五輪獨立行動並以<strong>修復心相優先</strong>；行動前參考公開唐門地圖攻略，確認「男弟子房」位於地圖右下角藍瓦建築，避免再次誤點其他場所。</p>
+
+        <div class="round-list">
+          <!-- R01 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R01</span>
+                <span>五月上旬｜男弟子房遇大師兄・琴棋書畫骰出 98</span>
+              </div>
+              <div class="round-stats">23/0/2/900 → 23/0/1/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析：</strong>貢獻 23、心相 0、行動 2、金錢 900。心相已歸零，優先點擊右下男弟子房尋求休息恢復，避免在低心相狀態繼續工作。</div>
+              <div class="round-row"><strong>決策與過程：</strong>進入男弟子房消耗 1 行動，觸發大師兄唐布衣找趙活遊玩事件，進入「有趣的事情」擲骰（0–99：&gt;60 琴棋書畫、&gt;20 吃喝嫖賭、&lt;=20 鬧小師妹）。無手選分支，選擇正常啟動接受隨機結果；骰出 <strong>98</strong> 進入「<strong>琴棋書畫</strong>」，按繼續、不使用逆天也不消耗額外資源。劇情抉擇「人家只不過穿體面點，何必呢？／啊，我好像懂。」選第二項「<strong>啊，我好像懂。</strong>」，以理解大師兄而非斥責維持同門好感。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>大師兄琴棋書畫事件完成並返回地圖，數值維持貢獻 <strong>23</strong>、心相 <strong>0</strong>、剩餘行動 <strong>1</strong>、金錢 <strong>900</strong>。</div>
+            </div>
+            <figure class="shot-box">
+              <img src="./assets/images/mortal-20261230-r01-dice98.jpg" alt="活俠傳 R01 男弟子房觸發大師兄有趣的事情擲骰 98，結果為琴棋書畫" loading="lazy" />
+              <figcaption>圖 1｜R01 實況畫面：大師兄「有趣的事情」擲骰 98，採正常結果進入「琴棋書畫」（未消耗逆天）。</figcaption>
+            </figure>
+          </article>
+
+          <!-- R02 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R02</span>
+                <span>五月上旬｜講經堂庶務（補貢獻與學問，結束上旬）</span>
+              </div>
+              <div class="round-stats">23/0/1/900 → 35/0/0/900（換旬行動回 3）</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析：</strong>心相仍為 0、剩餘行動 1。前往「講經堂」探查是否有靜坐休息或穩定恢復心相的選項。</div>
+              <div class="round-row"><strong>決策：</strong>講經堂實際選項僅「庶務」與「閒聊三師兄」，並無靜坐。因心相已為 0（不會再往負數掉落），選擇「<strong>庶務</strong>」穩定累積門派貢獻，同時避免觸發可能冗長的閒聊劇情。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>貢獻 <strong>23 → 35（+12）</strong>，心相 -16 但維持 <strong>0</strong>；<strong>學問 2</strong>、修養上升、性情下降、三師兄好感度上升；行動 0、金錢 900。事件結束後進展至<strong>第一年五月中旬</strong>，行動恢復為 3。</div>
+            </div>
+          </article>
+
+          <!-- R03 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R03</span>
+                <span>五月中旬｜男弟子房普通休息（心相首次拉回）</span>
+              </div>
+              <div class="round-stats">35/0/3/900 → 35/40/2/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析：</strong>五月中旬開局貢獻 35、心相 0、行動 3、金錢 900。優先進男弟子房恢復心相，為後續修練鋪路。</div>
+              <div class="round-row"><strong>決策：</strong>休息介面提供「休息」與「賭博」，選擇「<strong>普通休息</strong>」、不賭博（額外消耗行動與貢獻均為 0）。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>普通休息成功，心相 <strong>0 → 40（+40）</strong>，貢獻 <strong>35</strong>、剩餘行動 <strong>2</strong>、金錢 <strong>900</strong>。心相足夠後，下一輪可安排武學修練。</div>
+            </div>
+          </article>
+
+          <!-- R04 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R04</span>
+                <span>五月中旬｜練功場團練（提升武學與向心）</span>
+              </div>
+              <div class="round-stats">35/40/2/900 → 35/24/1/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析：</strong>心相 40、貢獻 35、行動 2。進入「練功場」優先一般修練而非與人決鬥，穩健提升武學能力。</div>
+              <div class="round-row"><strong>決策：</strong>練功場提供「掃除」與「團練」，選擇「<strong>團練</strong>」以強健體魄並增進同門情誼。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>團練成功，心相 <strong>40 → 24（-16）</strong>；數值更新為<strong>體力 4、內力 11、武學 4、向心 58</strong>（體力、內力、向心及三師兄好感皆上升）；貢獻 35、金錢 900、行動 1。</div>
+            </div>
+          </article>
+
+          <!-- R05 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R05</span>
+                <span>五月中旬｜男弟子房普通休息 → 進入五月下旬自動存檔</span>
+              </div>
+              <div class="round-stats">35/24/1/900 → 35/64/0/900（下旬行動回 3）</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析：</strong>第一批最後一輪，心相 24、貢獻 35、行動 1、金錢 900。已驗證普通休息可穩定回 +40 心相，優先補心相迎接下旬。</div>
+              <div class="round-row"><strong>決策：</strong>選「男弟子房 → 休息 → <strong>普通休息</strong>」（不選賭博）。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>普通休息成功，心相 <strong>24 → 64（+40）</strong>，貢獻 35、金錢 900、行動 0。進入<strong>第一年五月下旬</strong>（35 / 64 / 3 / 900）後立即觸發強制劇情並自動存檔（<code>2026-12-30 17:26:46</code>，傳奇002／第一年五月下旬／劇情），手動儲存鎖定，原有手動檔（001、002）保留不變、003 仍空白。</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 第二批五輪：R06-R10 -->
+      <section id="batch2-20261230" class="card">
+        <h2>第二批五輪｜2026-12-30（R06–R10：段考勝利與六月評點）</h2>
+        <p>承接第一年五月下旬劇情自動存檔（貢獻 35、心相 64、金錢 900、行動 3），延續計數為 <strong>R06–R10</strong>（不重複計數），持續遵守不覆蓋舊手動存檔原則。</p>
+
+        <div class="round-list">
+          <!-- R06 -->
+          <article class="round-card highlight-win">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag win">R06・段考勝利</span>
+                <span>五月下旬｜三師兄監考・8 回合擊敗唐門弟子＋後續劇情</span>
+              </div>
+              <div class="round-stats">35/64/3/900 → 35/100/3/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>考官擲骰與決策：</strong>段考考官擲骰（0–99：&gt;90 掌門、&gt;50 三師兄、&gt;20 二師兄、&lt;=20 大師兄）採正常擲骰不逆天，骰出 <strong>65（三師兄）</strong>，點繼續並<strong>保留逆天資源 5</strong>。</div>
+              <div class="round-row"><strong>比武策略：</strong>對手為唐門弟子（趙活血 <strong>98/98</strong>、氣 <strong>20/50</strong> vs 敵血 <strong>100/100</strong>、氣 <strong>20/50</strong>）。依戰況靈活採攻擊、備揍或嘴攻，首回合先試「捅人」（耗氣 7）測試傷害。</div>
+              <div class="round-row result"><strong>戰鬥結果：</strong>歷經 <strong>8 戰鬥回合獲勝</strong>！首回合捅人造成 10 傷、第二回合嘴攻回氣、其餘回合以捅人連擊；第六回合承受敵方絕招損 30 血，最終敵血歸 0，趙活剩餘 <strong>68/98</strong> 血量。</div>
+              <div class="round-row result"><strong>戰後變化與劇情抉擇：</strong>
+                <ul class="notes" style="margin-top: 6px; margin-bottom: 0;">
+                  <li>勝利獎勵：心相 <strong>64 → 94（+30）</strong>、<strong>武學 4 → 7</strong>、向心 <strong>58 → 47</strong>；三師兄稱讚趙活無師自通、同門刮目相看（不耗行動，行動仍為 3）。</li>
+                  <li>同寢出氣抉擇（「爽啦！」／「別這樣啦，還是以和為貴吧。」）：選第二項「<strong>別這樣啦，還是以和為貴吧。</strong>」，保持同門團結、避免對立。</li>
+                  <li>小師妹來訪：連三次心相 -10 後安慰趙活心相 +30 回 94；選項「多拍幾下／不難過了／否定安慰」選第二項「<strong>不難過了</strong>」，坦率回應善意，師妹好感上升。</li>
+                  <li>段考整體結算：心相達 <strong>100</strong>、貢獻 <strong>35</strong>、金錢 <strong>900</strong>、行動 <strong>3</strong>。</li>
+                </ul>
+              </div>
+            </div>
+            <figure class="shot-box">
+              <img src="./assets/images/mortal-20261230-r06-victory.jpg" alt="活俠傳 R06 段考比武獲勝畫面，三師兄監考下 8 回合擊敗唐門弟子" loading="lazy" />
+              <figcaption>圖 2｜R06 實況畫面：段考比武歷經 8 回合擊敗唐門弟子獲勝（趙活剩餘血量 68/98，武學 4→7）。</figcaption>
+            </figure>
+          </article>
+
+          <!-- R07 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R07</span>
+                <span>五月下旬｜練功場團練（大師兄帶操）</span>
+              </div>
+              <div class="round-stats">35/100/3/900 → 35/90/2/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析與決策：</strong>心相 100 充足、行動 3，前往「練功場 → <strong>團練</strong>」強化體力、內力及向心。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>大師兄帶操團練，心相 <strong>100 → 90（-10）</strong>，體力 <strong>3</strong>（下降）、向心 <strong>54</strong>、學問 <strong>3</strong>、<strong>輕功 13</strong> 上升、大師兄好感上升；貢獻 35、金錢 900、行動 2。</div>
+            </div>
+          </article>
+
+          <!-- R08 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R08</span>
+                <span>五月下旬｜講經堂庶務（提升貢獻與學問）</span>
+              </div>
+              <div class="round-stats">35/90/2/900 → 47/74/1/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析與決策：</strong>五月下旬剩餘行動 2、貢獻 35、心相 90，選「講經堂 → <strong>庶務</strong>」補門派貢獻與學問。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>貢獻 <strong>35 → 47（+12）</strong>，心相 <strong>90 → 74（-16）</strong>，<strong>學問 5</strong>、修養上升、三師兄好感提升、性情下降；行動 1、金錢 900。</div>
+            </div>
+          </article>
+
+          <!-- R09 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R09</span>
+                <span>五月下旬｜男弟子房普通休息（補滿心相迎六月）</span>
+              </div>
+              <div class="round-stats">47/74/1/900 → 47/100/0/900（六月行動回 3）</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析與決策：</strong>剩餘最後 1 行動（貢獻 47、心相 74），選「男弟子房 → 休息 → <strong>普通休息</strong>」（不賭博），先將心相補滿迎接六月。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>普通休息成功，心相 <strong>74 → 100</strong>（+40 達上限 100），貢獻 <strong>47</strong>、金錢 <strong>900</strong>、行動 <strong>0</strong>；隨後刷新進入第一年六月上旬。</div>
+            </div>
+          </article>
+
+          <!-- R10 -->
+          <article class="round-card highlight-warn">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag warn">R10・貢獻不足教訓</span>
+                <span>六月上旬｜唐門大家庭會議評點（需 50 貢獻，實際 47）</span>
+              </div>
+              <div class="round-stats">47/100/3/900 → -3/100/3/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>行動前分析：</strong>進入第一年六月上旬（行動 3、貢獻 47、心相 100、金錢 900），觸發每月唐門大家庭會議與評點；方針為穩健應對與維持門派團結。</div>
+              <div class="round-row"><strong>決策：</strong>六月評點要求 <strong>50 貢獻</strong>，我方實際僅 <strong>47</strong>（差 3 點），扣除 50 後貢獻變為 <strong>-3</strong>。面對選項「狡辯／沉默／（鎖定道德條件）」選擇「<strong>沉默</strong>」，承認不足、避免激化衝突。</div>
+              <div class="round-row result"><strong>輪次結果與存檔確認：</strong>選擇沉默後未再起衝突、性情下降；目前數值為貢獻 <span class="tag-red">-3</span>、心相 <span class="tag-green">100</span>、行動 <strong>3</strong>、金錢 <strong>900</strong>。四師兄隨即來訪通知掌門召見（下一個骰子尚未啟動）。自動存檔確認為 <strong>傳奇002・第一年六月上旬（劇情）2026-12-30 18:00:18</strong>，手動儲存仍鎖定，舊有手動檔 001、002 保持未覆蓋。</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 重要數值演變總表 -->
+      <section id="stats-summary" class="card">
+        <h2>重要數值演變總表（2026-12-30）</h2>
+        <p>以下僅依據實況原始紀錄彙整，未出現於單輪記錄之細項數值以「—」標示，不額外推估。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>輪次</th>
+                <th>遊戲時間</th>
+                <th>行動內容</th>
+                <th>貢獻</th>
+                <th>心相</th>
+                <th>行動</th>
+                <th>金錢</th>
+                <th>關鍵屬性與事件備註</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>起點</strong></td>
+                <td>五月上旬</td>
+                <td>讀檔（傳奇002）</td>
+                <td>13</td>
+                <td>15</td>
+                <td>3</td>
+                <td>900</td>
+                <td>原手動檔 2026/12/25 19:23:37（未覆蓋）</td>
+              </tr>
+              <tr>
+                <td><strong>前導</strong></td>
+                <td>五月上旬</td>
+                <td>煉丹房・製藥</td>
+                <td>23 <span class="tag-green">(+10)</span></td>
+                <td>0 <span class="tag-red">(-15)</span></td>
+                <td>2</td>
+                <td>900</td>
+                <td>二師兄責罵；心相歸零</td>
+              </tr>
+              <tr>
+                <td><strong>R01</strong></td>
+                <td>五月上旬</td>
+                <td>男弟子房（大師兄）</td>
+                <td>23</td>
+                <td>0</td>
+                <td>1</td>
+                <td>900</td>
+                <td>擲骰 <strong>98</strong> 琴棋書畫；選「啊，我好像懂。」</td>
+              </tr>
+              <tr>
+                <td><strong>R02</strong></td>
+                <td>五月上旬</td>
+                <td>講經堂・庶務</td>
+                <td>35 <span class="tag-green">(+12)</span></td>
+                <td>0</td>
+                <td>0 → 3</td>
+                <td>900</td>
+                <td>學問 2、修養↑、性情↓、三師兄好感↑</td>
+              </tr>
+              <tr>
+                <td><strong>R03</strong></td>
+                <td>五月中旬</td>
+                <td>男弟子房・普通休息</td>
+                <td>35</td>
+                <td>40 <span class="tag-green">(+40)</span></td>
+                <td>2</td>
+                <td>900</td>
+                <td>穩定回心相，不賭博</td>
+              </tr>
+              <tr>
+                <td><strong>R04</strong></td>
+                <td>五月中旬</td>
+                <td>練功場・團練</td>
+                <td>35</td>
+                <td>24 <span class="tag-red">(-16)</span></td>
+                <td>1</td>
+                <td>900</td>
+                <td>體力 4、內力 11、武學 4、向心 58、三師兄好感↑</td>
+              </tr>
+              <tr>
+                <td><strong>R05</strong></td>
+                <td>五月中旬</td>
+                <td>男弟子房・普通休息</td>
+                <td>35</td>
+                <td>64 <span class="tag-green">(+40)</span></td>
+                <td>0 → 3</td>
+                <td>900</td>
+                <td>進五月下旬觸發強制劇情（自動存檔 17:26:46）</td>
+              </tr>
+              <tr>
+                <td><strong>R06</strong></td>
+                <td>五月下旬</td>
+                <td>段考比武＋劇情</td>
+                <td>35</td>
+                <td>100 <span class="tag-green">(+36)</span></td>
+                <td>3</td>
+                <td>900</td>
+                <td><span class="tag-green">考官三師兄(骰65)、8回合勝(剩血68/98)</span>；武學 <strong>4→7</strong>、向心 58→47、逆天留 5、師妹好感↑</td>
+              </tr>
+              <tr>
+                <td><strong>R07</strong></td>
+                <td>五月下旬</td>
+                <td>練功場・團練</td>
+                <td>35</td>
+                <td>90 <span class="tag-red">(-10)</span></td>
+                <td>2</td>
+                <td>900</td>
+                <td>大師兄帶操；體力 3(↓)、向心 54、學問 3、輕功 13↑、大師兄好感↑</td>
+              </tr>
+              <tr>
+                <td><strong>R08</strong></td>
+                <td>五月下旬</td>
+                <td>講經堂・庶務</td>
+                <td>47 <span class="tag-green">(+12)</span></td>
+                <td>74 <span class="tag-red">(-16)</span></td>
+                <td>1</td>
+                <td>900</td>
+                <td>學問 5、修養↑、三師兄好感↑、性情↓</td>
+              </tr>
+              <tr>
+                <td><strong>R09</strong></td>
+                <td>五月下旬</td>
+                <td>男弟子房・普通休息</td>
+                <td>47</td>
+                <td>100 <span class="tag-green">(滿)</span></td>
+                <td>0 → 3</td>
+                <td>900</td>
+                <td>補滿心相迎六月</td>
+              </tr>
+              <tr>
+                <td><strong>R10</strong></td>
+                <td>六月上旬</td>
+                <td>唐門大家庭會議評點</td>
+                <td><span class="tag-red">-3 (-50)</span></td>
+                <td><span class="tag-green">100</span></td>
+                <td>3</td>
+                <td>900</td>
+                <td>評點需 50 貢獻（實 47）；選沉默、性情↓；四師兄通知掌門召見（自動存檔 18:00:18）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 段考勝利、貢獻不足教訓與下次建議 -->
+      <section id="review-next" class="card">
+        <h2>階段總結｜段考勝利、貢獻不足教訓與下次行動建議</h2>
+
+        <div class="callout green">
+          <strong>段考勝利重點（R06）：</strong>在三師兄監考（骰 65，未耗逆天、保留 5）下，對陣唐門弟子採取首回合捅人試探、次回合嘴攻回氣、後續捅人連擊的節奏，於第 8 回合穩定取勝（剩餘 68/98 血）。戰後武學由 4 升至 7，搭配「以和為貴」與「不難過了」兩次穩健抉擇，心相衝上 100 且同步提升三師兄與小師妹好感。
+        </div>
+
+        <div class="callout warn">
+          <strong>貢獻不足教訓（R10）：</strong>六月上旬唐門大家庭會議評點硬性要求 <strong>50 貢獻</strong>，五月下旬結束時實際貢獻為 <strong>47</strong>（僅差 3 點），遭扣除 50 後直接落入 <strong>-3</strong> 且性情下降。回顧 R09 當時心相已有 74，若在月底前優先確認貢獻門檻再決定是否休息，即可避免倒扣。
+        </div>
+
+        <h3>下次實況行動建議</h3>
+        <ul class="notes">
+          <li><strong>先累積貢獻度（最高優先）：</strong>修正月度節奏為「<strong>下個月底評點前，先累計至少 50 貢獻再安排休息</strong>」。目前貢獻為 <strong>-3</strong>、行動 <strong>3</strong>、心相 <strong>100</strong>，劇情結束回到自由行動後，建議優先安排「講經堂・庶務」（單次 +12 貢獻，心相 -16）或視心相搭配「煉丹・製藥」（+10 貢獻），先把貢獻拉回正數並朝 50 推進。</li>
+          <li><strong>承接六月上旬掌門召見劇情：</strong>從最新自動存檔（<code>2026-12-30 18:00:18</code>）繼續，四師兄已通知掌門召見且下一個骰子尚未啟動，依當下情境審慎評估是否使用逆天（目前保留 5）。</li>
+          <li><strong>手動存檔管理：</strong>原 <code>傳奇001</code> 與 <code>傳奇002</code> 手動檔目前皆完整未覆蓋；待劇情段結束、手動儲存解鎖後，可另存至空白的 <code>傳奇003</code> 欄位保留節點。</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 阿宅哥遊戲實況紀錄 — 部署於 GitHub Pages｜<a href="./index.html">返回多遊戲首頁</a>｜<a href="./progress.html">查看女神帝國進度</a>
+    </footer>
+  </div>
+</body>
+</html>
