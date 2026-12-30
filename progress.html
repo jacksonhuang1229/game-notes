@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《女神帝國：天使降臨》遊戲進度總覽｜2026-12-30</title>
-  <meta name="description" content="《女神帝國：天使降臨》2026年12月最新遊戲進度與實測紀錄：星落神苑10-32強化與站位互換實測突破、停於10-34（我方52.88萬 vs 敵方44.68萬），並完整保留12/29幽影神殿9-1歷史養成與神鑽儲值分析。" />
-  <meta name="keywords" content="女神帝國天使降臨, 遊戲進度, 星落神苑10-32, 星落神苑10-34, 幽影神殿9-1, 站位調整, 呂布, 天秤女神, 摩羯女神, 青行燈, 貂蟬, 神鑽儲值分析" />
+  <title>《女神帝國：天使降臨》遊戲進度總覽｜2026-12-31</title>
+  <meta name="description" content="《女神帝國：天使降臨》2026-12-31 最新進度總覽：推完第10章抵達月華神殿11-1備戰（我方62.16萬 vs 敵方47.06萬）、紅框主力陣容、聖龍厄焰與凝紅寶石首飾分析、第5輪千抽自選待領，並完整保留12/28–12/30歷史紀錄。" />
+  <meta name="keywords" content="女神帝國天使降臨, 遊戲進度, 月華神殿11-1, 星落神苑10-34, 聖龍厄焰, 凝紅寶石, 呂布, 天秤女神, 青行燈, 貂蟬, 摩羯女神, 千抽自選" />
   <meta name="robots" content="index, follow" />
-  <meta name="author" content="個人遊戲筆記" />
+  <meta name="author" content="阿宅哥遊戲實況紀錄" />
 
   <!-- Open Graph / Social Meta -->
-  <meta property="og:title" content="《女神帝國：天使降臨》遊戲進度總覽｜2026-12-30" />
-  <meta property="og:description" content="星落神苑 10-32 強化＋互換呂布與貂蟬站位單次實測突破，自動過 10-33 停於 10-34（52.88 萬戰力），含 12/29 歷史進度與儲值分析。" />
+  <meta property="og:title" content="《女神帝國：天使降臨》遊戲進度總覽｜2026-12-31" />
+  <meta property="og:description" content="已推完第10章抵達月華神殿11-1備戰（62.16萬 vs 敵47.06萬），附主力升等對照、新首飾面板、第5輪千抽自選評估與8張實況截圖證據。" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="zh_TW" />
-  <meta property="og:site_name" content="個人遊戲筆記" />
+  <meta property="og:site_name" content="阿宅哥遊戲實況紀錄" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="《女神帝國：天使降臨》遊戲進度總覽｜2026-12-30" />
-  <meta name="twitter:description" content="星落神苑 10-32 強化＋互換呂布與貂蟬站位單次實測突破，自動過 10-33 停於 10-34（52.88 萬戰力），含 12/29 歷史進度與儲值分析。" />
+  <meta name="twitter:title" content="《女神帝國：天使降臨》遊戲進度總覽｜2026-12-31" />
+  <meta name="twitter:description" content="已推完第10章抵達月華神殿11-1備戰（62.16萬 vs 敵47.06萬），附主力升等對照、新首飾面板、第5輪千抽自選評估與8張實況截圖證據。" />
 
   <style>
     :root {
@@ -348,6 +348,11 @@
       margin-top: 14px;
     }
 
+    .evidence-grid.portrait-gallery {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
     figure.evidence-card {
       background: #101624;
       border: 1px solid var(--border-color);
@@ -358,24 +363,43 @@
       gap: 10px;
     }
 
+    figure.evidence-card a.img-link {
+      display: block;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #0b0f18;
+    }
+
+    figure.evidence-card a.img-link:hover img {
+      opacity: 0.92;
+    }
+
     figure.evidence-card img {
       width: 100%;
       height: auto;
       display: block;
       border-radius: 8px;
       border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: opacity 0.2s ease;
     }
 
     figure.evidence-card figcaption {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--text-secondary);
-      line-height: 1.6;
+      line-height: 1.55;
     }
 
     figure.evidence-card figcaption strong {
       color: var(--accent-gold);
       display: block;
       margin-bottom: 4px;
+    }
+
+    .zoom-hint {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 0.78rem;
+      color: var(--accent-blue);
     }
 
     /* 表格樣式 */
@@ -458,9 +482,24 @@
       border-top: 1px solid var(--border-color);
     }
 
+    @media (max-width: 900px) {
+      .evidence-grid.portrait-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     @media (max-width: 720px) {
       .evidence-grid,
       .formation-grid {
+        grid-template-columns: 1fr;
+      }
+      .evidence-grid.portrait-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .evidence-grid.portrait-gallery {
         grid-template-columns: 1fr;
       }
     }
@@ -492,57 +531,343 @@
     <header>
       <div class="badge-row">
         <span class="badge">女神帝國：天使降臨</span>
-        <span class="badge green">2026-12-30 最新實測</span>
+        <span class="badge green">2026-12-31 最新實況</span>
         <span class="badge red">進度總覽入口</span>
       </div>
-      <h1>遊戲進度總覽｜星落神苑 10-34 現況與 10-32 站位實測紀錄</h1>
+      <h1>遊戲進度總覽｜月華神殿 11-1 備戰與 12/31 養成紀錄</h1>
       <div class="meta-info">
+        <span>玩家：明石諾拉 Lv.55（12/30 為 Lv.50；12/29 為 Lv.46）</span>
         <span>伺服器：妖刀姬 S20</span>
-        <span>玩家等級：Lv.50（12/29 為 Lv.46）</span>
-        <span>最後更新：2026-12-30</span>
+        <span>畫面資源：鑽石 2.2 萬、金幣 681.38 萬（四捨五入顯示）</span>
+        <span>最後更新：2026-12-31</span>
       </div>
     </header>
 
-    <!-- 關鍵數據儀表板 -->
+    <!-- 關鍵數據儀表板（2026-12-31 最新） -->
     <div class="stats-grid">
       <div class="stat-card">
-        <div class="stat-label">目前戰力</div>
-        <div class="stat-value">52.88 萬</div>
-        <div class="stat-sub">12/30 強化 +2.99 萬（約 +6%）</div>
+        <div class="stat-label">最新我方戰力</div>
+        <div class="stat-value">62.16 萬</div>
+        <div class="stat-sub">較 12/30 +9.28 萬（約 +17.55%）</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">主線進度</div>
-        <div class="stat-value">星落神苑 10-34</div>
-        <div class="stat-sub">已破 10-32 並自動通關 10-33</div>
+        <div class="stat-label">最新主線進度</div>
+        <div class="stat-value">月華神殿 11-1</div>
+        <div class="stat-sub">已推完第 10 章（尚無 11-1 勝敗證據）</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">10-34 敵方戰力</div>
-        <div class="stat-value">44.68 萬</div>
-        <div class="stat-sub">實測停止於 10-34 備戰</div>
+        <div class="stat-label">11-1 敵方戰力</div>
+        <div class="stat-value">47.06 萬</div>
+        <div class="stat-sub">敵 5 人均 129 級；領先 15.10 萬（約 32.1%）</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">累計儲值 / 12-30 耗鑽</div>
+        <div class="stat-label">已核實儲值（截至 12/30）</div>
         <div class="stat-value">$363 TWD</div>
-        <div class="stat-sub">12/30 強化未消耗鑽石</div>
+        <div class="stat-sub">12/31 儲值／消耗未核實，不推測</div>
       </div>
     </div>
 
-    <!-- 快速目錄 -->
+    <!-- 快速目錄（最新段落排前） -->
     <nav class="toc" aria-label="進度頁面目錄">
-      <div class="toc-title">快速導覽</div>
+      <div class="toc-title">快速導覽（最新紀錄置頂）</div>
       <ul>
-        <li><a href="#test-20261230">1. 12/30 實測：10-32 突破與站位交換</a></li>
-        <li><a href="#evidence-20261230">2. 12/30 事後現況與站位截圖</a></li>
+        <li><a href="#test-20261231">1. 🔥 12/31 實況：月華神殿 11-1 備戰、首飾與陣容</a></li>
+        <li><a href="#evidence-20261231">2. 🖼️ 12/31 手機實況截圖證據（8 張）</a></li>
         <li><a href="#timeline">3. 推圖與戰力成長時間軸</a></li>
-        <li><a href="#history-20261229">4. 歷史紀錄：12/29 主力數值（9-1）</a></li>
-        <li><a href="#topup">5. 儲值與神鑽性價比速查</a></li>
-        <li><a href="#next-steps">6. 接下來優化待辦</a></li>
+        <li><a href="#test-20261230">4. 12/30 實測：10-32 突破與站位交換</a></li>
+        <li><a href="#evidence-20261230">5. 12/30 事後現況與站位截圖</a></li>
+        <li><a href="#history-20261229">6. 歷史紀錄：12/29 主力數值（9-1）</a></li>
+        <li><a href="#topup">7. 儲值紀錄（截至 12/30）與神鑽速查</a></li>
+        <li><a href="#next-steps">8. 接下來優化待辦</a></li>
       </ul>
     </nav>
 
-    <!-- 2026-12-30 最新實測區塊 -->
+    <!-- 2026-12-31 最新實況區塊 -->
+    <section id="test-20261231" class="card">
+      <h2>1. 2026-12-31 上午手機實況紀錄｜月華神殿 11-1 備戰、新首飾與陣容分析</h2>
+      <p>玩家本人上午手機操作實況顯示，隊伍已順利推完第 10 章並抵達 <strong>月華神殿 11-1 備戰畫面</strong>；最新玩家 <strong>明石諾拉</strong> 等級升至 <strong>Lv.55</strong>（12/30 為 Lv.50），畫面顯示鑽石 <strong>2.2 萬</strong>、金幣 <strong>681.38 萬</strong>（皆為畫面四捨五入顯示）。</p>
+
+      <h3>一、戰力成長與主線進度對照（12/30 → 12/31）</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>時間節點</th>
+              <th>主線關卡（備戰畫面）</th>
+              <th>我方戰力</th>
+              <th>敵方戰力／等級</th>
+              <th>戰力差／增幅與證據狀態</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>2026-12-30</strong></td>
+              <td>星落神苑 10-34 備戰</td>
+              <td>52.88 萬</td>
+              <td>44.68 萬（敵 5 人 126 級）</td>
+              <td>當日已通過 10-33 並停於 10-34（Lv.50）</td>
+            </tr>
+            <tr>
+              <td><strong>2026-12-31（早段）</strong></td>
+              <td>星落神苑 10-34 備戰（首張戰鬥證據）</td>
+              <td><strong>60.15 萬</strong></td>
+              <td>44.68 萬（敵 5 人 126 級）</td>
+              <td>領先敵方 <strong>+15.47 萬</strong>；主力：呂布 120、天秤 115、青行燈 115、貂蟬 115、摩羯 113</td>
+            </tr>
+            <tr>
+              <td><strong>2026-12-31（最新）</strong></td>
+              <td><strong>月華神殿 11-1 備戰</strong></td>
+              <td><strong>62.16 萬</strong></td>
+              <td>47.06 萬（敵 5 人 129 級）</td>
+              <td>領先敵方 <strong>+15.10 萬（約 +32.1%）</strong>；較 12/30 <strong>+9.28 萬（約 +17.55%）</strong>，較同日 10-34 <strong>+2.01 萬（約 +3.34%）</strong>。<span class="tag-gold">已確認推完第 10 章抵達 11-1，尚無 11-1 勝敗證據</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>消費與儲值界線：</strong>本頁累計儲值 <code>$363 TWD</code> 僅標示「<strong>截至 2026-12-30</strong>」之已核實紀錄；2026-12-31 實況未核實是否有額外儲值或鑽石消耗，不做任何推測。
+      </div>
+
+      <h3>二、最新主力五人陣容與畫面位置示意（紅框 S+ 上陣）</h3>
+      <p>女神欄顯示 <strong>47/200</strong>（欄位容量，非獨立角色數），共鳴 <strong>11 級</strong>。上陣主力五人皆為<strong>紅框 S+</strong>，最新星級與等級變化如下：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>上陣主力</th>
+              <th>品質／星級</th>
+              <th>12/31 10-34 備戰</th>
+              <th>12/31 11-1 備戰（最新）</th>
+              <th>等級變化</th>
+              <th>畫面相對位置（依截圖示意）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>天秤女神</strong></td>
+              <td><span class="tag-red">紅框 S+</span>・二星</td>
+              <td>Lv.115</td>
+              <td><strong>Lv.121</strong></td>
+              <td><span class="tag-green">+6</span></td>
+              <td>靠中心偏前側</td>
+            </tr>
+            <tr>
+              <td><strong>呂布</strong></td>
+              <td><span class="tag-red">紅框 S+</span>・一星</td>
+              <td>Lv.120</td>
+              <td><strong>Lv.120</strong></td>
+              <td>不變</td>
+              <td>左側偏後側</td>
+            </tr>
+            <tr>
+              <td><strong>青行燈</strong></td>
+              <td><span class="tag-red">紅框 S+</span>・一星</td>
+              <td>Lv.115</td>
+              <td><strong>Lv.120</strong></td>
+              <td><span class="tag-green">+5</span></td>
+              <td>左側偏後側</td>
+            </tr>
+            <tr>
+              <td><strong>貂蟬</strong></td>
+              <td><span class="tag-red">紅框 S+</span>・一星</td>
+              <td>Lv.115</td>
+              <td><strong>Lv.115</strong></td>
+              <td>不變</td>
+              <td>靠中心偏前側</td>
+            </tr>
+            <tr>
+              <td><strong>摩羯女神</strong></td>
+              <td><span class="tag-red">紅框 S+</span>・一星</td>
+              <td>Lv.113</td>
+              <td><strong>Lv.113</strong></td>
+              <td>不變</td>
+              <td>左側偏後側（五人中最低等）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold">
+        <strong>站位說明：</strong>兩張 12/31 備戰畫面均維持「左側偏後側：<strong>呂布／青行燈／摩羯女神</strong>；靠中心偏前側：<strong>天秤女神／貂蟬</strong>」（僅依實際畫面相對位置示意，不推斷遊戲內官方陣位名稱）。
+      </div>
+
+      <h3>三、超值贈禮取得道具與兩件首飾面板分析</h3>
+      <p>於「超值贈禮」畫面確認領取：<strong>淚滴秘銀 300</strong>、<strong>聖龍厄焰（橙色首飾 Lv.1）</strong>、<strong>凝紅寶石（紫色首飾 Lv.1）</strong>。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>首飾名稱／品質</th>
+              <th>Lv.1 面板戰力</th>
+              <th>基礎屬性</th>
+              <th>裝備特效（Lv.1）</th>
+              <th>1–5 星特效成長</th>
+              <th>建議優先評估對象</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>聖龍厄焰</strong>（橙色 Lv.1）</td>
+              <td><strong>7,554</strong></td>
+              <td>攻擊 840、生命 1.14 萬、破甲 380、防禦 420</td>
+              <td>戰鬥傷害 <strong>+4%</strong></td>
+              <td>5.2% / 6.4% / 7.6% / 8.8% / 10%</td>
+              <td>主輸出 <strong>呂布</strong></td>
+            </tr>
+            <tr>
+              <td><strong>凝紅寶石</strong>（紫色 Lv.1）</td>
+              <td><strong>3,738</strong></td>
+              <td>攻擊 480、生命 4,800、破甲 260、防禦 140</td>
+              <td>戰鬥生命 <strong>+3%</strong></td>
+              <td>3.9% / 4.8% / 5.7% / 6.6% / 7.5%</td>
+              <td>前排坦克 <strong>天秤女神</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn">
+        <strong>事實邊界提醒：</strong>畫面僅確認「獲得道具與屬性說明」，<strong>尚未見到實際裝備在誰身上</strong>；兩件首飾面板戰力合計 <strong>11,292</strong> 並<strong>不代表隊伍總戰力會等額增加</strong>（需考量原裝備替換差額與加成規則）。建議先比較角色既有首飾並實戰測試後，再決定是否投入升星資源。
+      </div>
+
+      <h3>四、女神集結千抽自選（第 5 輪）待領取狀態</h3>
+      <ul class="notes">
+        <li><strong>達成條件：</strong>放置旅途 <code>10-44（1/1）</code> 與累計登入 <code>4 天（4/4）</code> 皆已達成；畫面顯示<strong>未領取</strong>，剩餘抽卡 <strong>87 次</strong>。</li>
+        <li><strong>三選一候選（均 S+ 核心）：</strong><strong>尼德霍格</strong>、<strong>趙雲</strong>、<strong>妖刀姬</strong>。</li>
+        <li><strong>背包持有核對：</strong>截圖可見背包已有 <strong>尼德霍格</strong> 與 <strong>妖刀姬</strong>；<strong>趙雲有無尚未確認</strong>。建議先核對升品素材需求與主陣容相性後再領取，目前不宣稱已領取。</li>
+      </ul>
+
+      <h3>五、背包截圖可見備用角色（非全清單）與下一步養成建議</h3>
+      <ul class="notes">
+        <li><strong>截圖可見備用 S+（橙框，均 113 級）：</strong>尼德霍格、呂布、金牛女神、妖刀姬、貓妖、芬里爾、青行燈、姑獲鳥、馬超、天秤女神（2 張）、獅子女神、貂蟬。</li>
+        <li><strong>截圖另可見 S 角色：</strong>半人馬、索貝克（3 張）、天蠍女神、大喬。（以上僅代表截圖可見範圍，<strong>非完整背包清單</strong>。）</li>
+        <li><strong>養成與 11-1 實測建議：</strong>優先拉升最低主力 <strong>摩羯女神（113）</strong>（若共鳴按最低主力等級共享，拉升最低主力可帶來全體共鳴效益），其次拉升 <strong>貂蟬（115）</strong>；天秤（121）與青行燈（120）本輪已有顯著提升。請<strong>保留同名卡作升品候選</strong>，先確認實際需求再操作，不要任意消耗或輕易換下紅品主力。11-1 建議先<strong>保留原站位實戰一次</strong>，記錄勝敗、傷害與存活情形再微調（敵 129 級高於我方，戰力領先仍不保證必勝）。</li>
+      </ul>
+    </section>
+
+    <!-- 2026-12-31 8 張手機截圖證據 -->
+    <section id="evidence-20261231" class="card">
+      <h2>2. 2026-12-31 手機實況截圖證據（8 張，點擊可看原圖）</h2>
+      <p>以下 8 張手機直圖均以自然比例響應式呈現，並採用延遲載入（lazy loading），點擊任一張圖片可開啟原圖檢視細節。</p>
+      <div class="evidence-grid portrait-gallery">
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-reward.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-reward.jpg" alt="2026-12-31 超值贈禮領取畫面，獲得淚滴秘銀 300、聖龍厄焰與凝紅寶石" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 1｜超值贈禮領取</strong>
+            確認獲得淚滴秘銀 300、橙色首飾「聖龍厄焰」Lv.1 與紫色首飾「凝紅寶石」Lv.1。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-holy-dragon.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-holy-dragon.jpg" alt="聖龍厄焰橙色首飾 Lv.1 屬性面板：戰力 7554、攻擊 840、生命 1.14 萬、戰鬥傷害 +4%" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 2｜聖龍厄焰面板</strong>
+            橙色首飾 Lv.1（戰力 7,554，戰傷 +4%，1–5 星 5.2%～10%）；僅見說明，未見裝備歸屬。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-crimson-gem.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-crimson-gem.jpg" alt="凝紅寶石紫色首飾 Lv.1 屬性面板：戰力 3738、攻擊 480、生命 4800、戰鬥生命 +3%" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 3｜凝紅寶石面板</strong>
+            紫色首飾 Lv.1（戰力 3,738，戰血 +3%，1–5 星 3.9%～7.5%）；僅見說明，未見裝備歸屬。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-stage-10-34.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-stage-10-34.jpg" alt="2026-12-31 星落神苑 10-34 備戰畫面：我方 60.15 萬 vs 敵方 44.68 萬，敵 5 人 126 級" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 4｜10-34 備戰（早段）</strong>
+            12/31 首張戰鬥證據：我方 60.15 萬 vs 敵 44.68 萬（敵 126 級）；天秤／青行燈／貂蟬 115。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-select-reward.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-select-reward.jpg" alt="女神集結千抽自選第 5 輪達成畫面：尼德霍格、趙雲、妖刀姬三選一未領取，剩餘 87 抽" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 5｜千抽第 5 輪待領</strong>
+            10-44 與登入 4 天已達成；尼德霍格／趙雲／妖刀姬均 S+ 核心，顯示未領取（剩 87 抽）。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-roster-main.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-roster-main.jpg" alt="2026-12-31 女神欄主力現況：47/200、共鳴 11 級，五名紅框 S+ 主力與星級等級" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 6｜紅框主力與共鳴</strong>
+            女神欄 47/200、共鳴 11 級；天秤 121 二星、呂布／青行燈 120、貂蟬 115、摩羯 113。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-roster-extra.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-roster-extra.jpg" alt="2026-12-31 背包截圖可見備用角色清單，橙框 S+ 均 113 級與部分 S 角色" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 7｜備用角色（可見）</strong>
+            可見橙框 S+ 均 113 級（含呂布、青行燈、天秤 2 張、貂蟬等）與部分 S 角色；非全清單。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+
+        <figure class="evidence-card">
+          <a class="img-link" href="./assets/images/goddess-20261231-stage-11-1.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/goddess-20261231-stage-11-1.jpg" alt="2026-12-31 月華神殿 11-1 備戰畫面：我方 62.16 萬 vs 敵方 47.06 萬，敵 5 人 129 級" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>圖 8｜月華神殿 11-1 備戰</strong>
+            最新關卡現況：已推完第 10 章，我方 62.16 萬 vs 敵 47.06 萬（敵 129 級）；尚無勝敗證據。<span class="zoom-hint">點擊檢視原圖 ↗</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 推圖里程碑（保留 12/28-12/30 歷史並新增 12/31） -->
+    <section id="timeline" class="card">
+      <h2>3. 推圖與戰力成長時間軸</h2>
+      <ul class="timeline">
+        <li>
+          <div class="tl-stage">2026-12-28｜星冕聖庭 7-14（戰力 13.61 萬）</div>
+          <div class="tl-detail">主力為天秤／青行燈／貂蟬（81）、妖刀姬（80）、摩羯女神（62）。發現共鳴等級受 62 級拖累，開始調整陣容與升星策略。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜星冕聖庭 7-30／魔星塔 54 層（戰力 15.47 萬）</div>
+          <div class="tl-detail">摩羯女神拉至 80 級，全員來到 80～81 級，整體續航與輸出穩定許多。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜神諭天樞 8-1 → 8-23（戰力 19.22 萬 → 19.78 萬）</div>
+          <div class="tl-detail">青行燈與天秤女神率先升上紅色 0 星，上限拉至 110 級並解鎖神器欄位。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜神諭天樞 8-28（戰力 25.04 萬）</div>
+          <div class="tl-detail">貂蟬、摩羯女神相繼升上紅星，共 4 隻紅星主力（剩妖刀姬卡 80 級）。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-29｜幽影神殿 9-1／魔星塔 75 層（戰力 26.8 萬 → 30.88 萬）</div>
+          <div class="tl-detail">突破 8-44 門檻，完成第 4 輪女神集結千抽自選（目標：青行燈）；首儲與加碼入手核心輸出「呂布」並升上紅品（魔星塔排名約第 78 名）。</div>
+        </li>
+        <li>
+          <div class="tl-stage">2026-12-30｜星落神苑 10-32 → 10-34（戰力 49.89 萬 → 52.88 萬）</div>
+          <div class="tl-detail">主力等級來到呂布 Lv.120、天秤 Lv.110、摩羯／青行燈／貂蟬 Lv.101。花費 110 萬金幣強化裝備後原站位重打 10-32 仍敗；改為僅互換呂布與貂蟬站位後成功通關 10-32（呂布 MVP）、自動過 10-33，當日停於 10-34。</div>
+        </li>
+        <li class="latest">
+          <div class="tl-stage">2026-12-31｜星落神苑 10-34（60.15 萬）→ 月華神殿 11-1 備戰（62.16 萬）</div>
+          <div class="tl-detail">玩家升至 Lv.55，紅框五主力來到天秤二星 121（+6）、呂布 120、青行燈 120（+5）、貂蟬 115、摩羯 113；領取聖龍厄焰與凝紅寶石，第 5 輪千抽自選達成待領。已確認推完第 10 章並抵達 11-1 備戰（我方 62.16 萬 vs 敵 47.06 萬／129 級，尚無勝敗證據）。</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 2026-12-30 實測區塊（完整保留） -->
     <section id="test-20261230" class="card">
-      <h2>1. 2026-12-30 實測紀錄｜星落神苑 10-32 裝備強化與站位調整</h2>
+      <h2>4. 2026-12-30 實測紀錄｜星落神苑 10-32 裝備強化與站位調整</h2>
       <p>初始戰力為 <strong>49.89 萬</strong>，挑戰 <strong>星落神苑 10-32</strong>（敵方戰力 <strong>49.90 萬</strong>）時原陣容失敗。本次以不換角、不耗鑽為前提，分兩階段測試「純裝備強化」與「單純互換站位」對通關的影響。</p>
 
       <h3>一、五人主力等級配置（12/30 實測當下）</h3>
@@ -652,7 +977,7 @@
       <ul class="notes">
         <li><span class="tag-green">10-32 戰勝</span>：互換站位後隨即通關，由<strong>呂布</strong>拿下全場最佳（MVP）。</li>
         <li><span class="tag-green">10-33 自動通過</span>：沿用相同陣容與站位自動通關。</li>
-        <li><strong>停止於星落神苑 10-34</strong>：目前我方戰力 <strong>52.88 萬</strong>，10-34 敵方戰力 <strong>44.68 萬</strong>（已停止推進並記錄現況）。</li>
+        <li><strong>當日停止於星落神苑 10-34</strong>：當時我方戰力 <strong>52.88 萬</strong>，10-34 敵方戰力 <strong>44.68 萬</strong>（已停止推進並記錄現況）。</li>
       </ul>
 
       <div class="callout warn">
@@ -662,60 +987,29 @@
 
     <!-- 2026-12-30 截圖佐證 -->
     <section id="evidence-20261230" class="card">
-      <h2>2. 2026-12-30 事後現況與站位截圖佐證</h2>
-      <p>以下兩張圖片均取自實測後實際遊戲畫面，並已裁切模擬器視窗外框與帳號列、遮蔽遊戲內角色名稱；兩張皆為<strong>事後現況與備戰站位紀錄，非 10-32 勝利當下之結算畫面</strong>。</p>
+      <h2>5. 2026-12-30 事後現況與站位截圖佐證</h2>
+      <p>以下兩張圖片均取自 12/30 實測後實際遊戲畫面，並已裁切模擬器視窗外框與帳號列、遮蔽遊戲內角色名稱；兩張皆為<strong>事後現況與備戰站位紀錄，非 10-32 勝利當下之結算畫面</strong>。</p>
       <div class="evidence-grid">
         <figure class="evidence-card">
           <img src="./assets/images/stage-10-34-20261230.png" alt="星落神苑 10-34 事後現況截圖，顯示戰力 52.88 萬與 10-34 主線進度" loading="lazy" />
           <figcaption>
-            <strong>圖 1｜事後現況（星落神苑 10-34）</strong>
+            <strong>圖 1｜12/30 事後現況（星落神苑 10-34）</strong>
             2026-12-30 突破 10-32 並自動通關 10-33 後，停留於 10-34 之主線畫面（戰力 52.88 萬、Lv.50；進度條已越過 10-32）。已裁切視窗外框並遮蔽角色名稱。
           </figcaption>
         </figure>
         <figure class="evidence-card">
           <img src="./assets/images/formation-10-34-20261230.png" alt="星落神苑 10-34 備戰畫面站位預覽，我方 52.88 萬對敵方 44.68 萬" loading="lazy" />
           <figcaption>
-            <strong>圖 2｜目前站位預覽（10-34 備戰畫面，非 10-32 勝利截圖）</strong>
+            <strong>圖 2｜12/30 站位預覽（10-34 備戰畫面，非 10-32 勝利截圖）</strong>
             顯示互換呂布與貂蟬後的最終站位（前排上天秤、前排下呂布；後排由上到下貂蟬、青行燈、摩羯），與 10-32 通關時使用之站位完全相同；敵方為 10-34（44.68 萬 vs 我方 52.88 萬）。已裁切視窗外框並遮蔽角色名稱。
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- 推圖里程碑（保留 12/28-12/29 歷史並新增 12/30） -->
-    <section id="timeline" class="card">
-      <h2>3. 推圖與戰力成長時間軸</h2>
-      <ul class="timeline">
-        <li>
-          <div class="tl-stage">2026-12-28｜星冕聖庭 7-14（戰力 13.61 萬）</div>
-          <div class="tl-detail">主力為天秤／青行燈／貂蟬（81）、妖刀姬（80）、摩羯女神（62）。發現共鳴等級受 62 級拖累，開始調整陣容與升星策略。</div>
-        </li>
-        <li>
-          <div class="tl-stage">2026-12-29｜星冕聖庭 7-30／魔星塔 54 層（戰力 15.47 萬）</div>
-          <div class="tl-detail">摩羯女神拉至 80 級，全員來到 80～81 級，整體續航與輸出穩定許多。</div>
-        </li>
-        <li>
-          <div class="tl-stage">2026-12-29｜神諭天樞 8-1 → 8-23（戰力 19.22 萬 → 19.78 萬）</div>
-          <div class="tl-detail">青行燈與天秤女神率先升上紅色 0 星，上限拉至 110 級並解鎖神器欄位。</div>
-        </li>
-        <li>
-          <div class="tl-stage">2026-12-29｜神諭天樞 8-28（戰力 25.04 萬）</div>
-          <div class="tl-detail">貂蟬、摩羯女神相繼升上紅星，共 4 隻紅星主力（剩妖刀姬卡 80 級）。</div>
-        </li>
-        <li>
-          <div class="tl-stage">2026-12-29｜幽影神殿 9-1／魔星塔 75 層（戰力 26.8 萬 → 30.88 萬）</div>
-          <div class="tl-detail">突破 8-44 門檻，完成第 4 輪女神集結千抽自選（目標：青行燈）；首儲與加碼入手核心輸出「呂布」並升上紅品（魔星塔排名約第 78 名）。</div>
-        </li>
-        <li class="latest">
-          <div class="tl-stage">2026-12-30｜星落神苑 10-32 → 10-34（戰力 49.89 萬 → 52.88 萬）</div>
-          <div class="tl-detail">主力等級來到呂布 Lv.120、天秤 Lv.110、摩羯／青行燈／貂蟬 Lv.101。花費 110 萬金幣強化裝備後原站位重打 10-32 仍敗；改為僅互換呂布與貂蟬站位後成功通關 10-32（呂布 MVP）、自動過 10-33，目前停於 10-34。</div>
-        </li>
-      </ul>
-    </section>
-
     <!-- 保留 12/29 歷史主力角色清單 -->
     <section id="history-20261229" class="card">
-      <h2>4. 歷史紀錄｜2026-12-29 主力角色狀態（幽影神殿 9-1 截圖數值）</h2>
+      <h2>6. 歷史紀錄｜2026-12-29 主力角色狀態（幽影神殿 9-1 截圖數值）</h2>
       <p>以下為 2026-12-29 推至幽影神殿 9-1 時的歷史數值快照，保留作為成長前後對照：</p>
       <div class="table-wrap">
         <table>
@@ -789,9 +1083,10 @@
       </div>
     </section>
 
-    <!-- 儲值與神鑽性價比紀錄（保留 12/29 完整內容） -->
+    <!-- 儲值與神鑽性價比紀錄（保留 12/29 完整內容，標註截至 12/30） -->
     <section id="topup" class="card">
-      <h2>5. 儲值紀錄與神鑽（代金券）性價比速查</h2>
+      <h2>7. 儲值紀錄（截至 2026-12-30）與神鑽（代金券）性價比速查</h2>
+      <p>以下累計儲值 <strong>$363 TWD</strong> 僅涵蓋截至 <strong>2026-12-30</strong> 之已核實紀錄；<strong>2026-12-31 實況未核實是否有新增儲值或消耗金額</strong>，不做推測。</p>
       <ul class="notes" style="margin-bottom: 14px;">
         <li><strong>已消費 1（12/29）：$33 TWD</strong>（6 神鑽＋首儲 60 鑽）→ 兌換第一階首儲贈禮「<strong>S+ 核心呂布</strong>」。</li>
         <li><strong>已消費 2（12/29）：$330 TWD</strong>（68 神鑽＋首儲 680 鑽，單價 <strong>$4.85 / 鑽</strong> 為全場最划算）→ 花 6 神鑽拿第二階「<strong>核心呂布本體＋紅裝護肩＋晉升英靈</strong>」，剩餘 <strong>62 神鑽</strong>保留觀望（12/30 實測未再額外耗鑽）。</li>
@@ -823,11 +1118,13 @@
 
     <!-- 下一步待辦 -->
     <section id="next-steps" class="card">
-      <h2>6. 接下來優化待辦</h2>
+      <h2>8. 接下來優化待辦</h2>
       <ul class="notes">
-        <li><strong>2026-12-30 新增待辦：</strong>累積<strong>呂布耳環（Lv.60）</strong>所需升星材料後再補強核心輸出，並視需要實測推進星落神苑 10-34 後續關卡（遇到卡點時優先驗證前／後排站位互換，不急著消耗鑽石）。</li>
-        <li><strong>12/29 延續紀錄：</strong>持續整理主力裝備欄紅點與換裝強化；第 4 輪千抽自選目標青行燈與背包額外 S+ 天秤女神用於後續升星規劃。</li>
-        <li><strong>神鑽保留原則（12/29）：</strong>剩餘神鑽（62 神鑽）可留給魔星塔每 30 層的「6 神鑽特惠禮包」，或高價值的月卡／特權卡，<strong>不建議為了 100 抽隨機 S+ 保底硬湊消費</strong>。</li>
+        <li><strong>2026-12-31 最新待辦 — 實測 11-1：</strong>先保留原站位實戰挑戰 <strong>月華神殿 11-1</strong> 一次，記錄勝敗、傷害與存活情形再調整（敵 129 級高於我方，戰力領先 32.1% 仍不保證必勝）。</li>
+        <li><strong>2026-12-31 最新待辦 — 等級與升品：</strong>優先拉升最低主力 <strong>摩羯女神（113）</strong>（若共鳴按最低主力等級共享，拉升最低主力具全體效益），其次 <strong>貂蟬（115）</strong>；保留同名卡（呂布、青行燈、天秤 2 張、貂蟬等）作升品候選，先查實際需求不要任意消耗或輕易換下紅品。</li>
+        <li><strong>2026-12-31 最新待辦 — 首飾與千抽第 5 輪：</strong>先比較既有首飾再評估 <strong>聖龍厄焰 → 呂布</strong>、<strong>凝紅寶石 → 天秤女神</strong> 與後續升星；第 5 輪千抽自選（尼德霍格／趙雲／妖刀姬）確認升品素材與趙雲持有情況後再領取。</li>
+        <li><strong>12/30 延續紀錄：</strong>持續關注呂布耳環（Lv.60）升星材料，遇卡關優先驗證站位調整。</li>
+        <li><strong>神鑽保留原則（截至 12/30）：</strong>既有原則為保留神鑽給魔星塔每 30 層「6 神鑽特惠禮包」或高價值月卡／特權卡，不為了 100 抽隨機 S+ 保底硬湊消費。</li>
       </ul>
     </section>
 
