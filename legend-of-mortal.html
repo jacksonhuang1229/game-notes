@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《活俠傳》實況紀錄專頁｜2026-12-30（六月上旬）｜阿宅哥遊戲實況紀錄</title>
-  <meta name="description" content="《活俠傳》2026-12-30 實況完整紀錄：前導初始煉丹與 R01–R10 兩批共十輪行動前分析、決策與結果、R01 大師兄琴棋書畫骰 98、R06 段考比武獲勝、六月評點貢獻不足教訓與最新六月上旬存檔建議。" />
-  <meta name="keywords" content="活俠傳, 阿宅哥遊戲實況紀錄, 趙活, 唐門, 煉丹, 大師兄琴棋書畫, 段考勝利, 六月上旬, 貢獻度, 心相" />
+  <title>《活俠傳》實況紀錄專頁｜2026-12-30（六月中旬・R01–R15）｜阿宅哥遊戲實況紀錄</title>
+  <meta name="description" content="《活俠傳》2026-12-30 實況完整紀錄：早場前導煉丹與 R01–R10（大師兄骰 98、段考獲勝、六月評點教訓），以及第二場 R11–R15（掌門召見支持三師兄、瑞杏夢境、庶務衝貢獻由 -3 升至 26，現處第一年六月中旬地圖）。" />
+  <meta name="keywords" content="活俠傳, 阿宅哥遊戲實況紀錄, 趙活, 唐門, 煉丹, 大師兄琴棋書畫, 段考勝利, 掌門召見, 瑞杏夢境, 六月中旬, 貢獻度, 心相" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="阿宅哥遊戲實況紀錄" />
 
   <!-- Open Graph / Social Meta -->
-  <meta property="og:title" content="《活俠傳》實況紀錄專頁｜2026-12-30（六月上旬）" />
-  <meta property="og:description" content="前導煉丹＋R01–R10 完整行動紀錄：段考比武 8 回合獲勝、六月評點貢獻 47 差 3 點變 -3 教訓，最新自動存檔第一年六月上旬。" />
+  <meta property="og:title" content="《活俠傳》實況紀錄專頁｜2026-12-30（六月中旬・R01–R15）" />
+  <meta property="og:description" content="早場 R01–R10＋第二場 R11–R15 完整行動紀錄：最新進度第一年六月中旬地圖，貢獻 26（-3→26）、心相 8、行動 3、金錢 900。" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="zh_TW" />
   <meta property="og:site_name" content="阿宅哥遊戲實況紀錄" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="《活俠傳》實況紀錄專頁｜2026-12-30（六月上旬）" />
-  <meta name="twitter:description" content="前導煉丹＋R01–R10 完整行動紀錄：段考比武 8 回合獲勝、六月評點貢獻 47 差 3 點變 -3 教訓，最新自動存檔第一年六月上旬。" />
+  <meta name="twitter:title" content="《活俠傳》實況紀錄專頁｜2026-12-30（六月中旬・R01–R15）" />
+  <meta name="twitter:description" content="早場 R01–R10＋第二場 R11–R15 完整行動紀錄：最新進度第一年六月中旬地圖，貢獻 26（-3→26）、心相 8、行動 3、金錢 900。" />
 
   <style>
     :root {
@@ -409,6 +409,17 @@
     }
 
     /* 遊戲截圖卡片 */
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .shot-grid figure.shot-box {
+      margin-top: 0;
+    }
+
     figure.shot-box {
       margin-top: 12px;
       background: #0b0f18;
@@ -432,6 +443,34 @@
       font-size: 0.86rem;
       color: var(--text-secondary);
       text-align: center;
+    }
+
+    .session-divider {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 26px 0 12px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: rgba(96, 165, 250, 0.08);
+      border: 1px solid rgba(96, 165, 250, 0.3);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
+
+    .session-divider.s2 {
+      background: rgba(74, 222, 128, 0.08);
+      border-color: rgba(74, 222, 128, 0.32);
+      color: var(--accent-green);
+    }
+
+    .session-divider span {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-secondary);
     }
 
     /* 表格樣式 */
@@ -487,6 +526,12 @@
       border-top: 1px solid var(--border-color);
     }
 
+    @media (max-width: 720px) {
+      .shot-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 600px) {
       header, section.card {
         padding: 18px 16px;
@@ -519,34 +564,34 @@
     <header>
       <div class="badge-row">
         <span class="badge">活俠傳</span>
-        <span class="badge green">更新至 2026-12-30</span>
-        <span class="badge blue">第一年六月上旬</span>
-        <span class="badge">前導事件＋R01–R10 實況紀錄</span>
+        <span class="badge green">更新至 2026-12-30 第二場</span>
+        <span class="badge blue">第一年六月中旬（地圖）</span>
+        <span class="badge">早場 R01–R10 ＋ 第二場 R11–R15</span>
       </div>
-      <h1>《活俠傳》實況紀錄｜第一年五月上旬至六月上旬</h1>
+      <h1>《活俠傳》實況紀錄｜第一年五月上旬至六月中旬</h1>
       <div class="meta-info">
         <span>主角身分：趙活（唐門雜魚）</span>
-        <span>最新存檔：傳奇002・第一年六月上旬（劇情）自動存檔 2026-12-30 18:00:18</span>
-        <span>下一步重點：先累積門派貢獻度（月底評點門檻 50）</span>
+        <span>第二場進度：第一年六月中旬地圖（未確認新存檔時間、未另存手動檔）</span>
+        <span>下一步重點：先普通休息，再至少兩次 +12 庶務達 50 貢獻</span>
       </div>
     </header>
 
-    <!-- 最新進度儀表板（六月上旬） -->
+    <!-- 最新進度儀表板（第二場結束：六月中旬地圖） -->
     <div class="stats-grid" aria-label="最新進度數值總覽">
       <div class="stat-card">
         <div class="stat-label">最新進度時間</div>
-        <div class="stat-value">六月上旬</div>
-        <div class="stat-sub">第一年・四師兄通知掌門召見</div>
+        <div class="stat-value">六月中旬</div>
+        <div class="stat-sub">第一年・唐門地圖現況</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">門派貢獻</div>
-        <div class="stat-value negative">-3</div>
-        <div class="stat-sub">六月評點需 50，原 47 扣 50</div>
+        <div class="stat-value good">26</div>
+        <div class="stat-sub">第二場 -3 → 26（+29，距 50 差 24）</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">心相</div>
-        <div class="stat-value good">100</div>
-        <div class="stat-sub">滿值上限（100）</div>
+        <div class="stat-value negative">8</div>
+        <div class="stat-sub">偏低，下一動優先普通休息</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">金錢 / 剩餘行動</div>
@@ -556,25 +601,150 @@
     </div>
 
     <div class="callout gold" style="margin-bottom: 22px;">
-      <strong>存檔狀態與手動檔未覆蓋說明：</strong>最新進度已由遊戲於 <strong>2026-12-30 18:00:18</strong> 自動保存至「<strong>傳奇002・第一年六月上旬（劇情）</strong>」（時間點在六月門派評點與選擇之後，四師兄來訪通知掌門召見，下一個骰子尚未啟動）。因目前仍處於劇情觸發鎖定狀態，系統暫時鎖定手動儲存；<strong>原有手動存檔（傳奇001、傳奇002 原 2026/12/25 19:23:37 手動檔）皆完整保留未覆蓋</strong>，傳奇003 欄位仍為空白。<strong>下一步建議優先累積門派貢獻</strong>，避免下次月底評點再次不足。
+      <strong>存檔與場次銜接說明（不混淆舊存檔）：</strong>第二場開場時載入的是早場結束後的「<strong>傳奇002・第一年六月上旬（劇情）自動存檔 2026-12-30 18:00:18</strong>」。完成 R11–R15 後，遊戲畫面已推進並停留在<strong>第一年六月中旬唐門地圖</strong>（貢獻 <strong>26</strong>、心相 <strong>8</strong>、行動 <strong>3</strong>、金錢 <strong>900</strong>），但本場結束時<strong>並未另存新手動檔，也未重新核對新的自動存檔時間</strong>（原有手動檔 <code>傳奇001</code>、<code>傳奇002</code> 維持未覆蓋，請勿將 18:00:18 舊自動檔誤認為六月中旬存檔）。<strong>下一步策略：先普通休息補心相，再至少執行兩次 +12 貢獻的講經堂庶務達 50 門檻</strong>。
     </div>
 
     <!-- 快速導覽 -->
     <nav class="toc" aria-label="活俠傳紀錄目錄">
-      <div class="toc-title">2026-12-30 實況目錄</div>
+      <div class="toc-title">2026-12-30 實況目錄（分場次）</div>
       <ul>
+        <li><a href="#session2-20261230">🔥 第二場：R11–R15（六月上旬 → 六月中旬）</a></li>
+        <li><a href="#session1-20261230">早場總覽：前導煉丹 ＋ R01–R10</a></li>
         <li><a href="#prelude-20261230">前導事件：讀檔與初始煉丹</a></li>
-        <li><a href="#batch1-20261230">第一批五輪（R01–R05）</a></li>
-        <li><a href="#batch2-20261230">第二批五輪（R06–R10）</a></li>
-        <li><a href="#stats-summary">重要數值演變總表</a></li>
-        <li><a href="#review-next">段考勝利、貢獻教訓與下次建議</a></li>
+        <li><a href="#batch1-20261230">早場第一批（R01–R05）</a></li>
+        <li><a href="#batch2-20261230">早場第二批（R06–R10）</a></li>
+        <li><a href="#stats-summary">R01–R15 重要數值演變總表</a></li>
+        <li><a href="#review-next">階段總結與下次建議</a></li>
       </ul>
     </nav>
 
     <main>
       <!-- =====================================================
-           日期區塊：2026-12-30（未來追加新日期時，可於上方新增新 <section> 區塊）
+           2026-12-30 第二場：R11–R15（置於早場之前或清楚分區，方便先看最新進度）
            ===================================================== -->
+      <div id="session2-20261230" class="session-divider s2">
+        <div>第二場實況｜2026-12-30（R11–R15：掌門召見、瑞杏夢境與衝刺門派貢獻）</div>
+        <span>起點：載入六月上旬 18:00:18 自動檔 → 現況：六月中旬地圖（貢獻 -3 → 26）</span>
+      </div>
+
+      <section id="batch3-20261230" class="card">
+        <h2>第二場五輪｜2026-12-30（R11–R15：貢獻由 -3 轉正至 26）</h2>
+        <p>本場入場時載入早場結束後之「<strong>傳奇002・第一年六月上旬（劇情）自動存檔 18:00:18</strong>」（貢獻 -3、心相 100、行動 3、金錢 900），延續編號為 <strong>R11–R15</strong>，核心目標為穩健走完掌門召見劇情並全力累積貢獻度；全程未覆蓋舊手動檔。</p>
+
+        <div class="round-list">
+          <!-- R11 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R11</span>
+                <span>六月上旬｜掌門召見擲骰 9・支持三師兄・選擇「我要活著」</span>
+              </div>
+              <div class="round-stats">-3/100/3/900 → -3/0/3/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>前況與行動前分析：</strong>位於男弟子房（貢獻 -3、心相 100、行動 3、金錢 900）。先正常推進四師兄唐惟元通知的掌門召見劇情，擲骰採正常隨機結果、不使用逆天，待劇情結束後再累積貢獻。</div>
+              <div class="round-row"><strong>決策與重要選項：</strong>
+                <ul class="notes" style="margin-top: 6px; margin-bottom: 0;">
+                  <li><strong>召見擲骰（0–99：&lt;=30 我是無辜的／&lt;=60 難道掌門終於要收我入門了？／&gt;60 難道是那件事？）：</strong>正常啟動骰出 <strong>9</strong>，走「<strong>我是無辜的</strong>」（保留逆天 5，不重骰）。</li>
+                  <li><strong>繼任掌門人選抉擇（大／二／三師兄或自己）：</strong>評估大師兄武功最高但不負責任、二師兄毒術強但人緣差、三師兄閱歷豐富且江湖風評佳（武學較弱），決定選擇「<strong>支持三師兄</strong>」，維持門派穩定、兼顧聲望人際，也延續先前庶務與監考之互動（實際影響待驗證）。</li>
+                  <li><strong>婚事衝擊與人生抉擇：</strong>掌門詢問小師妹是否願嫁大師兄，受劇情影響心相由 <strong>100 → 40</strong>（非養成消耗）。隨後面對四個人生抉擇（不活了／我要活著／希望人間不要這麼險惡／不用努力變厲害〔無藥可救〕），選第二項「<strong>我要活著</strong>」，維持穩健生存與後續培養，避開可能終結遊戲的分支。</li>
+                </ul>
+              </div>
+              <div class="round-row result"><strong>輪次結果：</strong>選「我要活著」後切入新場景「瑞杏（杏花仙）夢境」並獲得鼓勵。R11 結束時貢獻 <strong>-3</strong>（不變）、心相 <strong>100 → 0</strong>、行動 <strong>3</strong>、金錢 <strong>900</strong>，無逆天消耗（仍保留 5）。</div>
+            </div>
+            <figure class="shot-box">
+              <img src="./assets/images/mortal-20261230-r11-support.jpg" alt="活俠傳 R11 正心堂掌門召見劇情，繼任掌門人選抉擇支持三師兄" loading="lazy" />
+              <figcaption>圖 3｜R11 實況畫面：正心堂掌門召見後，繼任掌門人選抉擇支持三師兄（保留逆天 5）。</figcaption>
+            </figure>
+          </article>
+
+          <!-- R12 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R12</span>
+                <span>六月上旬｜瑞杏夢醒・三師兄床邊勸告（選擇「你說的對」）</span>
+              </div>
+              <div class="round-stats">-3/0/3/900 → -3/0/3/900（回地圖）</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>前況與行動前分析：</strong>進入獨立的瑞杏夢境事件（貢獻 -3、心相 0、行動 3、金錢 900），以繼續生存與穩健培養為原則推進劇情。</div>
+              <div class="round-row"><strong>決策：</strong>瑞杏鼓勵後趙活夢醒，三師兄在床邊照料並確認掌門宣布將衣缽傳予大師兄，勸趙活勿執著小師妹婚事。選項「小師妹的歸宿就是我（嘴硬）」／「你說的對」中選第二項「<strong>你說的對</strong>」，尊重小師妹自主並接受現實、先穩定心緒。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>趙活坦言並未妄想、只想遠遠看著小師妹，三師兄勸其放下求不得之事。劇情結束時<strong>性情、修養上升，處世下降</strong>，順利回到第一年六月上旬唐門地圖；數值維持貢獻 <strong>-3</strong>、心相 <strong>0</strong>、行動 <strong>3</strong>、金錢 <strong>900</strong>。</div>
+            </div>
+          </article>
+
+          <!-- R13 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R13</span>
+                <span>六月上旬｜男弟子房普通休息（心相 0 → 40）</span>
+              </div>
+              <div class="round-stats">-3/0/3/900 → -3/40/2/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>前況與行動前分析：</strong>六月上旬唐門地圖，貢獻 -3、心相 0、行動 3、金錢 900。避免心相 0 直接工作，先回右下藍瓦男弟子房補心相，再開始衝貢獻。</div>
+              <div class="round-row"><strong>決策：</strong>前往「男弟子房 → 休息 → <strong>普通休息</strong>」（不選賭博）。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>普通休息成功，心相 <strong>0 → 40（+40）</strong>，貢獻 <strong>-3</strong>、行動 <strong>3 → 2</strong>、金錢 <strong>900</strong>。心相已足以負荷講經堂庶務（既往約 -16 心相、+12 貢獻）。</div>
+            </div>
+            <figure class="shot-box">
+              <img src="./assets/images/mortal-20261230-r13-rest.jpg" alt="活俠傳 R13 男弟子房普通休息完成，心相由 0 恢復至 40" loading="lazy" />
+              <figcaption>圖 4｜R13 實況畫面：男弟子房普通休息成功，心相由 0 補回至 40，為後續庶務衝貢獻鋪路。</figcaption>
+            </figure>
+          </article>
+
+          <!-- R14 -->
+          <article class="round-card">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag">R14</span>
+                <span>六月上旬｜講經堂庶務・招募文宣（貢獻由負轉正 -3 → 9）</span>
+              </div>
+              <div class="round-stats">-3/40/2/900 → 9/24/1/900</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>前況與行動前分析：</strong>六月上旬地圖，貢獻 -3、心相 40、行動 2、金錢 900。心相有餘裕，優先透過講經堂庶務把門派貢獻拉回正數並兼顧學問。</div>
+              <div class="round-row"><strong>決策：</strong>前往「講經堂 → <strong>庶務</strong>」。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>完成「招募文宣」事件，貢獻 <strong>-3 → 9（+12）</strong> 成功轉正！心相 <strong>40 → 24（-16）</strong>、行動 <strong>2 → 1</strong>、金錢 <strong>900</strong>；附帶數值為<strong>名聲 15（提升）、門人 52、道德下降</strong>。</div>
+            </div>
+          </article>
+
+          <!-- R15 -->
+          <article class="round-card highlight-win">
+            <div class="round-head">
+              <div class="round-title">
+                <span class="round-tag win">R15・額外貢獻 +5</span>
+                <span>六月上旬 → 六月中旬｜講經堂庶務合計 +17（貢獻 9 → 26）</span>
+              </div>
+              <div class="round-stats">9/24/1/900 → 26/8/0/900（六月中旬行動回 3）</div>
+            </div>
+            <div class="round-body">
+              <div class="round-row"><strong>前況與行動前分析：</strong>六月上旬最後 1 行動，貢獻 9、心相 24、金錢 900。評估心相 24 尚足以再承受一次庶務（預期貢獻 21、心相 8），決定趁換旬前再衝一次貢獻，留待下一場開場先休息。</div>
+              <div class="round-row"><strong>決策：</strong>再次執行「講經堂 → <strong>庶務</strong>」。</div>
+              <div class="round-row result"><strong>輪次結果：</strong>事件描述庶務繁重，先獲得 <strong>+12</strong> 貢獻至 21，結算時再額外 <strong>+5</strong> 至 <strong>26（單輪合計 +17）</strong>！心相 <strong>24 → 8（-16）</strong>、行動 <strong>1 → 0</strong>、金錢 <strong>900</strong>。結算換旬後返回<strong>第一年六月中旬唐門地圖</strong>（貢獻 <strong>26</strong>、心相 <strong>8</strong>、行動 <strong>3</strong>、金錢 <strong>900</strong>），暫停於地圖畫面、未開啟新活動，亦未另存手動檔（原手動檔保留未覆蓋，且尚未確認新自動存檔時間）。</div>
+            </div>
+            <div class="shot-grid">
+              <figure class="shot-box">
+                <img src="./assets/images/mortal-20261230-r15-work.jpg" alt="活俠傳 R15 講經堂庶務結算畫面，貢獻先加 12 再額外加 5 至 26，心相降至 8" loading="lazy" />
+                <figcaption>圖 5｜R15 實況畫面：講經堂庶務基礎 +12 並觸發額外 +5（合計 +17），貢獻升至 26、心相 8。</figcaption>
+              </figure>
+              <figure class="shot-box">
+                <img src="./assets/images/mortal-20261230-r15-map.jpg" alt="活俠傳 R15 完成換旬後之第一年六月中旬唐門地圖，顯示貢獻 26、心相 8、行動 3、金錢 900" loading="lazy" />
+                <figcaption>圖 6｜R15 結算後現況：已進入第一年六月中旬唐門地圖（貢獻 26、心相 8、行動 3、金錢 900）。</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           2026-12-30 早場：前導煉丹 ＋ R01–R10（完整保留已公開內容）
+           ===================================================== -->
+      <div id="session1-20261230" class="session-divider">
+        <div>早場實況｜2026-12-30（前導煉丹 ＋ R01–R10：心相修復、段考勝利與六月評點）</div>
+        <span>起點：五月上旬原手動檔 → 結束：六月上旬劇情自動檔 18:00:18</span>
+      </div>
 
       <!-- 前導事件：初始煉丹（獨立標示，不計入 R01-R10） -->
       <section id="prelude-20261230" class="card">
@@ -927,7 +1097,57 @@
                 <td><span class="tag-green">100</span></td>
                 <td>3</td>
                 <td>900</td>
-                <td>評點需 50 貢獻（實 47）；選沉默、性情↓；四師兄通知掌門召見（自動存檔 18:00:18）</td>
+                <td>早場結束：評點需 50（實 47）；選沉默、性情↓；四師兄通知掌門召見（自動存檔 18:00:18）</td>
+              </tr>
+              <tr>
+                <td><strong>R11</strong></td>
+                <td>六月上旬</td>
+                <td>掌門召見＋繼任／婚事</td>
+                <td>-3</td>
+                <td><span class="tag-red">0 (-100)</span></td>
+                <td>3</td>
+                <td>900</td>
+                <td>第二場起（載 18:00:18 檔）：骰 9 走「我是無辜的」、支持三師兄、選「我要活著」；逆天留 5</td>
+              </tr>
+              <tr>
+                <td><strong>R12</strong></td>
+                <td>六月上旬</td>
+                <td>瑞杏夢境＋三師兄勸告</td>
+                <td>-3</td>
+                <td>0</td>
+                <td>3</td>
+                <td>900</td>
+                <td>選「你說的對」；性情↑、修養↑、處世↓；返回六月上旬地圖</td>
+              </tr>
+              <tr>
+                <td><strong>R13</strong></td>
+                <td>六月上旬</td>
+                <td>男弟子房・普通休息</td>
+                <td>-3</td>
+                <td>40 <span class="tag-green">(+40)</span></td>
+                <td>2</td>
+                <td>900</td>
+                <td>不賭博，補心相準備衝貢獻</td>
+              </tr>
+              <tr>
+                <td><strong>R14</strong></td>
+                <td>六月上旬</td>
+                <td>講經堂・庶務（文宣）</td>
+                <td>9 <span class="tag-green">(+12)</span></td>
+                <td>24 <span class="tag-red">(-16)</span></td>
+                <td>1</td>
+                <td>900</td>
+                <td>貢獻轉正；名聲 15↑、門人 52、道德↓</td>
+              </tr>
+              <tr>
+                <td><strong>R15</strong></td>
+                <td>六月中旬</td>
+                <td>講經堂・庶務（繁重）</td>
+                <td><span class="tag-green">26 (+17)</span></td>
+                <td><span class="tag-red">8 (-16)</span></td>
+                <td>0 → 3</td>
+                <td>900</td>
+                <td>先 +12 再額外 +5（合計 +17）；第二場淨增貢獻 +29，停於六月中旬地圖（未驗新存檔時間）</td>
               </tr>
             </tbody>
           </table>
@@ -936,21 +1156,25 @@
 
       <!-- 段考勝利、貢獻不足教訓與下次建議 -->
       <section id="review-next" class="card">
-        <h2>階段總結｜段考勝利、貢獻不足教訓與下次行動建議</h2>
+        <h2>階段總結｜早場亮點、第二場進展與下次行動建議</h2>
 
         <div class="callout green">
-          <strong>段考勝利重點（R06）：</strong>在三師兄監考（骰 65，未耗逆天、保留 5）下，對陣唐門弟子採取首回合捅人試探、次回合嘴攻回氣、後續捅人連擊的節奏，於第 8 回合穩定取勝（剩餘 68/98 血）。戰後武學由 4 升至 7，搭配「以和為貴」與「不難過了」兩次穩健抉擇，心相衝上 100 且同步提升三師兄與小師妹好感。
+          <strong>早場亮點 — 段考勝利（R06）：</strong>在三師兄監考（骰 65，未耗逆天、保留 5）下，對陣唐門弟子採取首回合捅人試探、次回合嘴攻回氣、後續捅人連擊的節奏，於第 8 回合穩定取勝（剩餘 68/98 血）。戰後武學由 4 升至 7，搭配「以和為貴」與「不難過了」兩次穩健抉擇，心相衝上 100 且同步提升三師兄與小師妹好感。
         </div>
 
         <div class="callout warn">
-          <strong>貢獻不足教訓（R10）：</strong>六月上旬唐門大家庭會議評點硬性要求 <strong>50 貢獻</strong>，五月下旬結束時實際貢獻為 <strong>47</strong>（僅差 3 點），遭扣除 50 後直接落入 <strong>-3</strong> 且性情下降。回顧 R09 當時心相已有 74，若在月底前優先確認貢獻門檻再決定是否休息，即可避免倒扣。
+          <strong>早場教訓 — 貢獻不足（R10）：</strong>六月上旬唐門大家庭會議評點硬性要求 <strong>50 貢獻</strong>，五月下旬結束時實際貢獻為 <strong>47</strong>（僅差 3 點），遭扣除 50 後直接落入 <strong>-3</strong> 且性情下降。
         </div>
 
-        <h3>下次實況行動建議</h3>
+        <div class="callout">
+          <strong>第二場進展 — 劇情穩健通過與貢獻大幅回血（R11–R15）：</strong>在掌門召見與婚事劇情心相歸零後，連續做出穩健抉擇（支持三師兄、「我要活著」、「你說的對」，保留逆天 5），回地圖後立即採「1 次休息＋2 次庶務」將貢獻由 <strong>-3 拉升至 26（淨增 +29）</strong>，距離月底 50 貢獻門檻已追回超過一半（僅差 24）。
+        </div>
+
+        <h3>下次實況行動建議（承接六月中旬地圖：26 / 8 / 3 / 900）</h3>
         <ul class="notes">
-          <li><strong>先累積貢獻度（最高優先）：</strong>修正月度節奏為「<strong>下個月底評點前，先累計至少 50 貢獻再安排休息</strong>」。目前貢獻為 <strong>-3</strong>、行動 <strong>3</strong>、心相 <strong>100</strong>，劇情結束回到自由行動後，建議優先安排「講經堂・庶務」（單次 +12 貢獻，心相 -16）或視心相搭配「煉丹・製藥」（+10 貢獻），先把貢獻拉回正數並朝 50 推進。</li>
-          <li><strong>承接六月上旬掌門召見劇情：</strong>從最新自動存檔（<code>2026-12-30 18:00:18</code>）繼續，四師兄已通知掌門召見且下一個骰子尚未啟動，依當下情境審慎評估是否使用逆天（目前保留 5）。</li>
-          <li><strong>手動存檔管理：</strong>原 <code>傳奇001</code> 與 <code>傳奇002</code> 手動檔目前皆完整未覆蓋；待劇情段結束、手動儲存解鎖後，可另存至空白的 <code>傳奇003</code> 欄位保留節點。</li>
+          <li><strong>第一動先普通休息：</strong>目前心相僅 <strong>8</strong>，進場應優先點男弟子房「普通休息」（不賭博），先將心相拉回安全區間（預期 8 → 48），避免低心相工作。</li>
+          <li><strong>接著至少兩次 +12 貢獻庶務達 50：</strong>目前貢獻 <strong>26</strong>，距下一次月底評點 50 門檻尚差 <strong>24</strong>；安排至少兩次講經堂庶務（單次 +12 貢獻、-16 心相）即可達標，實際順序視心相與隨機額外加成微調。</li>
+          <li><strong>存檔確認提醒：</strong>第二場係載入早場六月上旬（18:00:18）自動檔進行至六月中旬地圖，<strong>目前尚未驗證新自動存檔時間，也未另存手動檔</strong>（原 <code>傳奇001</code>、<code>傳奇002</code> 手動檔皆維持未覆蓋）。建議後續於地圖可存檔時，先另存一份至空白的 <code>傳奇003</code> 欄位以確保進度安全。</li>
         </ul>
       </section>
     </main>
